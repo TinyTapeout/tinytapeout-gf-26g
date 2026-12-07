@@ -1,7 +1,7 @@
-id: 'ttgf26f'
-name: 'Tiny Tapeout GF 26f'
+id: 'ttgf26g'
+name: 'Tiny Tapeout GF 26g'
 pdk: 'gf180mcuD'
-end_date: '2026-12-07'
+end_date: '2026-12-11'
 project_dir: 'projects'
 top_level_macro: 'tt_gf_wrapper'
 powered_netlists: true
