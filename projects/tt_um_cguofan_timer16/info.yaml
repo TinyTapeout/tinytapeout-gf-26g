@@ -1,0 +1,38 @@
+# Final manufacturing source is Verilog; Wokwi is a demonstration harness.
+project:
+  title: "16-bit Timer and PWM"
+  author: "Chen Guofan"
+  discord: ""
+  description: "Programmable 16-bit timer with prescaler, PWM, coherent snapshot and interrupt flag"
+  language: "Verilog"
+  clock_hz: 1000000
+  tiles: "1x1"
+  top_module: "tt_um_cguofan_timer16"
+  source_files:
+    - "project.v"
+pinout:
+  ui[0]: "WDATA0"
+  ui[1]: "WDATA1"
+  ui[2]: "WDATA2"
+  ui[3]: "WDATA3"
+  ui[4]: "WDATA4"
+  ui[5]: "WDATA5"
+  ui[6]: "WDATA6"
+  ui[7]: "WDATA7"
+  uo[0]: "RDATA0"
+  uo[1]: "RDATA1"
+  uo[2]: "RDATA2"
+  uo[3]: "RDATA3"
+  uo[4]: "RDATA4"
+  uo[5]: "RDATA5"
+  uo[6]: "RDATA6"
+  uo[7]: "RDATA7"
+  uio[0]: "ADDR0 (input)"
+  uio[1]: "ADDR1 (input)"
+  uio[2]: "ADDR2 (input)"
+  uio[3]: "ADDR3 (input)"
+  uio[4]: "WR (input)"
+  uio[5]: "PWM (output)"
+  uio[6]: "IRQ (output)"
+  uio[7]: "RUNNING (output)"
+yaml_version: 6
