@@ -1,0 +1,38 @@
+# Verilog is the manufacturing source. Wokwi is a generated demo harness.
+project:
+  title: "8-bit ALU and Accumulator"
+  author: "Chen Guofan"
+  discord: ""
+  description: "8-bit registered ALU with shared add/subtract datapath, logic, shifts, accumulator and CZNV flags"
+  language: "Verilog"
+  clock_hz: 1000000
+  tiles: "1x1"
+  top_module: "tt_um_cguofan_alu8"
+  source_files:
+    - "project.v"
+pinout:
+  ui[0]: "DATA0"
+  ui[1]: "DATA1"
+  ui[2]: "DATA2"
+  ui[3]: "DATA3"
+  ui[4]: "DATA4"
+  ui[5]: "DATA5"
+  ui[6]: "DATA6"
+  ui[7]: "DATA7"
+  uo[0]: "READ0"
+  uo[1]: "READ1"
+  uo[2]: "READ2"
+  uo[3]: "READ3"
+  uo[4]: "READ4"
+  uo[5]: "READ5"
+  uo[6]: "READ6"
+  uo[7]: "READ7"
+  uio[0]: "CMD0 (input)"
+  uio[1]: "CMD1 (input)"
+  uio[2]: "OP0 (input)"
+  uio[3]: "OP1 (input)"
+  uio[4]: "OP2 (input)"
+  uio[5]: "ACC (input)"
+  uio[6]: "VIEW0 (input)"
+  uio[7]: "VIEW1 (input)"
+yaml_version: 6
