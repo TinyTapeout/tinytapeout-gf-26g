@@ -1,0 +1,49 @@
+146. Printing statistics.
+
+=== tt_um_CLARKSON_TIME ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1216        - wires
+     1251        - wire bits
+      209        - public wires
+      244        - public wire bits
+        8        - ports
+       43        - port bits
+     1232 3.24E+04 cells
+       30  526.848   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       12  263.424   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        8  193.178   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       16  351.232   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       61 1.07E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        5  120.736   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        6  184.397   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       78  1541.03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        6   79.027   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      132 1.16E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      191 1.43E+04   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+       10  790.272   gf180mcu_fd_sc_mcu7t5v0__dffsnq_1
+       27  889.056   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      140  1536.64   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       37  568.557   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        7  138.298   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      109 1.44E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       25   439.04   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       18  395.136   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      128 2.25E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        7  184.397   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+       31  680.512   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       15  362.208   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        9  237.082   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       21  368.794   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        1   21.952   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
+       12  342.451   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       66 1.74E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+
+   Chip area for module '\tt_um_CLARKSON_TIME': 32442.860800
+     of which used for sequential elements: 15045.900800 (46.38%)
+

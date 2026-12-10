@@ -1,0 +1,49 @@
+# Tiny Tapeout project information
+project:
+  title: "TIMEPIVOT WATCHLAB"
+  author: "CLARKSON"
+  discord: "clarkson_47454"
+  description: "Digital mechanical watch timing diagnostic engine"
+  language: "Verilog"
+  clock_hz: 25175000
+  tiles: "1x1"
+  top_module: "tt_um_CLARKSON_TIME"
+  source_files:
+    - "project.v"
+    - "pulse_sync.v"
+    - "beat_rate.v"
+    - "timestamp.v"
+    - "beat_error.v"
+    - "statistics.v"
+    - "dropout.v"
+    - "uart.v"
+
+pinout:
+  ui[0]: "WATCH_IN"
+  ui[1]: "ENABLE"
+  ui[2]: "CLEAR"
+  ui[3]: "BPH_SEL0"
+  ui[4]: "BPH_SEL1"
+  ui[5]: "BPH_SEL2"
+  ui[6]: "TX_REQ"
+  ui[7]: "DIAG_MODE"
+
+  uo[0]: "UART_TX"
+  uo[1]: "VALID"
+  uo[2]: "DROPOUT"
+  uo[3]: "BEAT_ERR"
+  uo[4]: "ABNORMAL"
+  uo[5]: "READY"
+  uo[6]: "STATS_VALID"
+  uo[7]: "CONFIG_ERR"
+
+  uio[0]: ""
+  uio[1]: ""
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+yaml_version: 6
