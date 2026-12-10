@@ -1,0 +1,49 @@
+# Tiny Tapeout project information
+project:
+  title:        "8-bit CPU"
+  author:       "Bjorn Lim"
+  discord:      "bjxrnn"
+  description:  "Tiny 8-bit CPU: 4 registers, 16 byte program memory loaded through the input pins, 16 instructions"
+  language:     "Verilog"
+  clock_hz:     0
+
+  tiles: "1x1"
+
+  top_module:  "tt_um_bjornlim_cpu8"
+
+  source_files:
+    - "project.v"
+
+pinout:
+  # Inputs
+  ui[0]: "DATA0"
+  ui[1]: "DATA1"
+  ui[2]: "DATA2"
+  ui[3]: "DATA3"
+  ui[4]: "DATA4"
+  ui[5]: "DATA5"
+  ui[6]: "DATA6"
+  ui[7]: "DATA7"
+
+  # Outputs
+  uo[0]: "OUT0"
+  uo[1]: "OUT1"
+  uo[2]: "OUT2"
+  uo[3]: "OUT3"
+  uo[4]: "OUT4"
+  uo[5]: "OUT5"
+  uo[6]: "OUT6"
+  uo[7]: "OUT7"
+
+  # Bidirectional pins
+  uio[0]: "PROG"
+  uio[1]: "WR"
+  uio[2]: "PC0"
+  uio[3]: "PC1"
+  uio[4]: "PC2"
+  uio[5]: "PC3"
+  uio[6]: "HALTED"
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6
