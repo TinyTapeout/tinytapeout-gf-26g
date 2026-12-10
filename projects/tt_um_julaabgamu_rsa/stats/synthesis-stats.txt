@@ -1,0 +1,51 @@
+136. Printing statistics.
+
+=== tt_um_julaabgamu_rsa ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1091        - wires
+     1126        - wire bits
+      148        - public wires
+      183        - public wire bits
+        8        - ports
+       43        - port bits
+     1107  2.6E+04 cells
+       21  368.794   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       12  263.424   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      107 1.88E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       14  338.061   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        7   215.13   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       39  770.515   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       92  807.834   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      140 8.91E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        8  561.971   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      104 1.14E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       23  353.427   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        4   79.027   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      146 1.92E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       18  316.109   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        3   65.856   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       34  746.368   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      152 2.67E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        5  131.712   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+        9  197.568   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        8  193.178   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        6  158.054   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+       15  263.424   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__tieh
+       12   105.37   gf180mcu_fd_sc_mcu7t5v0__tiel
+       27  770.515   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       71  1870.31   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       10  504.896   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_julaabgamu_rsa': 26043.852800
+     of which used for sequential elements: 8912.512000 (34.22%)
+
