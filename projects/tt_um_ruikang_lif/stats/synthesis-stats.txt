@@ -1,0 +1,44 @@
+133. Printing statistics.
+
+=== tt_um_ruikang_lif ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      258        - wires
+      293        - wire bits
+       44        - public wires
+       79        - public wire bits
+        8        - ports
+       43        - port bits
+      274 6.18E+03 cells
+       10  175.616   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        1   21.952   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       18  316.109   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        9  177.811   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       21  184.397   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       36 2.29E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       21  230.496   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       14   215.13   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        9  177.811   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+       28  368.794   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       19   333.67   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       20  351.232   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        3   65.856   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        6   105.37   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        7  184.397   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
+        7  184.397   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        1    50.49   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_ruikang_lif': 6181.683200
+     of which used for sequential elements: 2291.788800 (37.07%)
+
