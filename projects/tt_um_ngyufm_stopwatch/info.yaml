@@ -3,7 +3,7 @@ project:
   title:        "Picosecond Stopwatch (Vernier ring TDC)"      # Project title
   author:       "ngyufm"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Vernier ring-oscillator time-to-digital converter: measures START->STOP intervals with ~50-450 ps resolution"      # One line description of what your project does
+  description:  "Vernier ring-oscillator time-to-digital converter: measures START->STOP intervals with ~25-550 ps resolution"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     50000000       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -20,6 +20,8 @@ project:
   source_files:
     - "project.v"
     - "tdc_ring.v"
+    - "sns_ring.v"
+    - "spi_slave.v"
     - "ripple_counter.v"
     - "sync2.v"
 
@@ -29,7 +31,7 @@ pinout:
   # Inputs
   ui[0]: "START (rising edge)"
   ui[1]: "STOP (rising edge)"
-  ui[2]: "ARM (1 = clear, 0 = armed)"
+  ui[2]: "ARM (1 = clear and hold, 1->0 = arm)"
   ui[3]: "TRIM[0]"
   ui[4]: "TRIM[1]"
   ui[5]: "SEL[0] result byte select"
@@ -49,12 +51,12 @@ pinout:
   # Bidirectional pins
   uio[0]: "DONE (output)"
   uio[1]: "CAL mode (input)"
-  uio[2]: ""
-  uio[3]: ""
-  uio[4]: ""
-  uio[5]: ""
-  uio[6]: ""
-  uio[7]: ""
+  uio[2]: "SPI CS_n (input, tie high if SPI unused)"
+  uio[3]: "SPI SCK (input, mode 0, <= 4 MHz)"
+  uio[4]: "SPI MOSI (input)"
+  uio[5]: "SPI MISO (output)"
+  uio[6]: "MON ring monitor (output)"
+  uio[7]: "TX pulse (output when TX_EN=1, pulse/echo mode)"
 
 # Do not change!
 yaml_version: 6
