@@ -1,0 +1,40 @@
+project:
+  title: "Basic CNN Hardware Accelerator"
+  author: "SongCY96"
+  discord: ""
+  description: "A streaming 3 x 3 convolution with one signed MAC, ReLU and 2 x 2 max pooling."
+  language: "Verilog"
+  clock_hz: 20000000
+  tiles: "1x1"
+  top_module: "tt_um_songcy96_basic_cnn"
+  source_files:
+    - "project.v"
+    - "cnn_accelerator.v"
+
+pinout:
+  ui[0]: "PIXEL_0"
+  ui[1]: "PIXEL_1"
+  ui[2]: "PIXEL_2"
+  ui[3]: "WEIGHT_0"
+  ui[4]: "WEIGHT_1"
+  ui[5]: "WEIGHT_2"
+  ui[6]: "WEIGHT_3_SIGN"
+  ui[7]: "INPUT_VALID"
+  uo[0]: "RESULT_0"
+  uo[1]: "RESULT_1"
+  uo[2]: "RESULT_2"
+  uo[3]: "RESULT_3"
+  uo[4]: "RESULT_4"
+  uo[5]: "RESULT_5"
+  uo[6]: "RESULT_6"
+  uo[7]: "RESULT_7"
+  uio[0]: "RESULT_8"
+  uio[1]: "CONV_DONE"
+  uio[2]: "POOL_DONE"
+  uio[3]: "POOL_SELECT"
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+yaml_version: 6
