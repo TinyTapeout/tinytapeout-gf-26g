@@ -1,58 +1,59 @@
 # Tiny Tapeout project information
 project:
-  title:        "3-bit Ripple Carry Adder/Subtractor"      # Project title
-  author:       "pe8sutd"      # Your name
+  title:        "32-bit Majority-Logic SLF Adder"      # Project title
+  author:       "zijiechow"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "Adds or subtracts two 3-bit numbers with carry in, and shows the result as a hex digit on the 7-segment display and in binary on the uio pins"      # One line description of what your project does
+  description:  "Two 32-bit adders sharing a majority-gate Ladner-Fischer carry tree: full majority-logic SLF and a reduced AND/OR/XOR variant"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+  clock_hz:     20000000       # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  "tt_um_pe8sutd_ripple_addsub"
+  top_module:  "tt_um_zijiechow_slf32"
 
   # List your project's source files here.
   # Source files must be in ./src and you must list each source file separately, one per line.
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "project.v"
-    - "ripple_addsub.v"
-    - "hex7seg.v"
+    - "slf_adder.v"
+    - "maj3.v"
+    - "slfr_sum.v"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "A0"
-  ui[1]: "A1"
-  ui[2]: "A2"
-  ui[3]: "B0"
-  ui[4]: "B1"
-  ui[5]: "B2"
-  ui[6]: "CIN (carry in / borrow in)"
-  ui[7]: "MODE (0 = add, 1 = subtract)"
+  ui[0]: "DATA0"
+  ui[1]: "DATA1"
+  ui[2]: "DATA2"
+  ui[3]: "DATA3"
+  ui[4]: "DATA4"
+  ui[5]: "DATA5"
+  ui[6]: "DATA6"
+  ui[7]: "DATA7"
 
   # Outputs
-  uo[0]: "SEG_A"
-  uo[1]: "SEG_B"
-  uo[2]: "SEG_C"
-  uo[3]: "SEG_D"
-  uo[4]: "SEG_E"
-  uo[5]: "SEG_F"
-  uo[6]: "SEG_G"
-  uo[7]: "DP (minus sign)"
+  uo[0]: "RDATA0"
+  uo[1]: "RDATA1"
+  uo[2]: "RDATA2"
+  uo[3]: "RDATA3"
+  uo[4]: "RDATA4"
+  uo[5]: "RDATA5"
+  uo[6]: "RDATA6"
+  uo[7]: "RDATA7"
 
   # Bidirectional pins
-  uio[0]: "RESULT0 (LSB)"
-  uio[1]: "RESULT1"
-  uio[2]: "RESULT2"
-  uio[3]: "RESULT3 (MSB)"
-  uio[4]: "MINUS (1 = negative)"
-  uio[5]: "Always 0"
-  uio[6]: "Always 0"
-  uio[7]: "Always 0"
+  uio[0]: "ADDR0"
+  uio[1]: "ADDR1"
+  uio[2]: "ADDR2"
+  uio[3]: "WE"
+  uio[4]: "CAP"
+  uio[5]: "SEL"
+  uio[6]: ""
+  uio[7]: ""
 
 # Do not change!
 yaml_version: 6

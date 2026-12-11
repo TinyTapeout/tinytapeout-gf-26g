@@ -1,0 +1,102 @@
+112. Printing statistics.
+
+=== maj3 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        5        - wires
+        5        - wire bits
+        5        - public wires
+        5        - public wire bits
+        4        - ports
+        4        - port bits
+        2   39.514 cells
+        1   30.733   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__inv_1
+
+   Chip area for module '\maj3': 39.513600
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== tt_um_zijiechow_slf32 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      607        - wires
+      642        - wire bits
+      298        - public wires
+      333        - public wire bits
+        8        - ports
+       43        - port bits
+      463 1.48E+04 cells
+       16  280.986   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       30  526.848   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       31  612.461   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+       20  175.616   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       98 7.31E+03   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+       32  280.986   gf180mcu_fd_sc_mcu7t5v0__inv_1
+       80  2634.24   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       29  318.304   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        7  107.565   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       46  605.875   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+        4   70.246   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+        3   52.685   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       18  158.054   gf180mcu_fd_sc_mcu7t5v0__tiel
+        1   28.538   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        1   52.685   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       30  790.272   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       15  757.344   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+      160        - submodules
+      160        -   maj3
+
+   Chip area for module '\tt_um_zijiechow_slf32': 14811.014400
+     of which used for sequential elements: 7314.406400 (49.38%)
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+      783 2.11E+04 tt_um_zijiechow_slf32
+        2   39.514 maj3
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+     1407        - wires
+     1442        - wire bits
+     1098        - public wires
+     1133        - public wire bits
+      648        - ports
+      683        - port bits
+        -        - memories
+        -        - memory bits
+        -        - processes
+      783 2.11E+04 cells
+       16  280.986   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       30  526.848   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+      160 4.92E+03   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       31  612.461   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+       20  175.616   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       98 7.31E+03   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+      192 1.69E+03   gf180mcu_fd_sc_mcu7t5v0__inv_1
+       80  2634.24   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       29  318.304   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        7  107.565   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       46  605.875   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+        4   70.246   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+        3   52.685   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       18  158.054   gf180mcu_fd_sc_mcu7t5v0__tiel
+        1   28.538   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        1   52.685   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       30  790.272   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       15  757.344   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+      160 6.32E+03 submodules
+      160 6.32E+03   maj3
+
+   Chip area for top module '\tt_um_zijiechow_slf32': 21133.190400
+     of which used for sequential elements: 7314.406400 (34.61%)
+
