@@ -116,7 +116,6 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN ui_in[0]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 316.530 159.720 316.830 160.720 ;
@@ -125,7 +124,6 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN ui_in[1]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 309.250 159.720 309.550 160.720 ;
@@ -134,7 +132,6 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN ui_in[2]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 301.970 159.720 302.270 160.720 ;
@@ -143,7 +140,6 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN ui_in[3]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 294.690 159.720 294.990 160.720 ;
@@ -152,7 +148,6 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN ui_in[4]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 287.410 159.720 287.710 160.720 ;
@@ -161,7 +156,6 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN ui_in[5]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 280.130 159.720 280.430 160.720 ;
@@ -170,7 +164,6 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN ui_in[6]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 272.850 159.720 273.150 160.720 ;
@@ -179,7 +172,6 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN ui_in[7]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 265.570 159.720 265.870 160.720 ;
@@ -396,7 +388,7 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN uo_out[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.986000 ;
+    ANTENNADIFFAREA 1.060800 ;
     PORT
       LAYER Metal4 ;
         RECT 200.050 159.720 200.350 160.720 ;
@@ -405,7 +397,7 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN uo_out[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.986000 ;
+    ANTENNADIFFAREA 1.060800 ;
     PORT
       LAYER Metal4 ;
         RECT 192.770 159.720 193.070 160.720 ;
@@ -414,7 +406,7 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN uo_out[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.986000 ;
+    ANTENNADIFFAREA 1.060800 ;
     PORT
       LAYER Metal4 ;
         RECT 185.490 159.720 185.790 160.720 ;
@@ -423,7 +415,7 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN uo_out[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.182800 ;
+    ANTENNADIFFAREA 1.060800 ;
     PORT
       LAYER Metal4 ;
         RECT 178.210 159.720 178.510 160.720 ;
@@ -432,7 +424,7 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN uo_out[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 2.932000 ;
+    ANTENNADIFFAREA 1.060800 ;
     PORT
       LAYER Metal4 ;
         RECT 170.930 159.720 171.230 160.720 ;
@@ -441,7 +433,7 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN uo_out[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 2.932000 ;
+    ANTENNADIFFAREA 1.060800 ;
     PORT
       LAYER Metal4 ;
         RECT 163.650 159.720 163.950 160.720 ;
@@ -450,7 +442,7 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN uo_out[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 2.932000 ;
+    ANTENNADIFFAREA 1.060800 ;
     PORT
       LAYER Metal4 ;
         RECT 156.370 159.720 156.670 160.720 ;
@@ -459,7 +451,7 @@ MACRO tt_um_astrap1_tinytape_checkers
   PIN uo_out[7]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.182800 ;
+    ANTENNADIFFAREA 1.060800 ;
     PORT
       LAYER Metal4 ;
         RECT 149.090 159.720 149.390 160.720 ;
@@ -549,9 +541,9 @@ MACRO tt_um_astrap1_tinytape_checkers
       LAYER Metal1 ;
         RECT 3.360 3.620 343.280 157.100 ;
       LAYER Metal2 ;
-        RECT 19.020 3.730 334.740 160.070 ;
+        RECT 19.020 3.730 338.100 160.070 ;
       LAYER Metal3 ;
-        RECT 18.970 3.780 334.790 160.020 ;
+        RECT 18.970 3.780 338.150 160.020 ;
       LAYER Metal4 ;
         RECT 33.210 159.420 39.590 159.720 ;
         RECT 40.490 159.420 46.870 159.720 ;
@@ -594,24 +586,22 @@ MACRO tt_um_astrap1_tinytape_checkers
         RECT 309.850 159.420 316.230 159.720 ;
         RECT 317.130 159.420 323.510 159.720 ;
         RECT 324.410 159.420 330.790 159.720 ;
-        RECT 331.690 159.420 332.500 159.720 ;
-        RECT 32.620 157.400 332.500 159.420 ;
-        RECT 32.620 115.450 57.450 157.400 ;
-        RECT 59.650 115.450 60.750 157.400 ;
-        RECT 62.950 115.450 96.320 157.400 ;
-        RECT 98.520 115.450 99.620 157.400 ;
-        RECT 101.820 115.450 135.190 157.400 ;
-        RECT 137.390 115.450 138.490 157.400 ;
-        RECT 140.690 115.450 174.060 157.400 ;
-        RECT 176.260 115.450 177.360 157.400 ;
-        RECT 179.560 115.450 212.930 157.400 ;
-        RECT 215.130 115.450 216.230 157.400 ;
-        RECT 218.430 115.450 251.800 157.400 ;
-        RECT 254.000 115.450 255.100 157.400 ;
-        RECT 257.300 115.450 290.670 157.400 ;
-        RECT 292.870 115.450 293.970 157.400 ;
-        RECT 296.170 115.450 329.540 157.400 ;
-        RECT 331.740 115.450 332.500 157.400 ;
+        RECT 32.620 157.400 331.380 159.420 ;
+        RECT 32.620 5.690 57.450 157.400 ;
+        RECT 59.650 5.690 60.750 157.400 ;
+        RECT 62.950 5.690 96.320 157.400 ;
+        RECT 98.520 5.690 99.620 157.400 ;
+        RECT 101.820 5.690 135.190 157.400 ;
+        RECT 137.390 5.690 138.490 157.400 ;
+        RECT 140.690 5.690 174.060 157.400 ;
+        RECT 176.260 5.690 177.360 157.400 ;
+        RECT 179.560 5.690 212.930 157.400 ;
+        RECT 215.130 5.690 216.230 157.400 ;
+        RECT 218.430 5.690 251.800 157.400 ;
+        RECT 254.000 5.690 255.100 157.400 ;
+        RECT 257.300 5.690 290.670 157.400 ;
+        RECT 292.870 5.690 293.970 157.400 ;
+        RECT 296.170 5.690 329.540 157.400 ;
   END
 END tt_um_astrap1_tinytape_checkers
 END LIBRARY
