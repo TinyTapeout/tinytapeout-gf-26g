@@ -2,9 +2,9 @@ VERSION 5.7 ;
   NOWIREEXTENSIONATPIN ON ;
   DIVIDERCHAR "/" ;
   BUSBITCHARS "[]" ;
-MACRO tt_um_pe8sutd_ripple_addsub
+MACRO tt_um_zijiechow_slf32
   CLASS BLOCK ;
-  FOREIGN tt_um_pe8sutd_ripple_addsub ;
+  FOREIGN tt_um_zijiechow_slf32 ;
   ORIGIN 0.000 0.000 ;
   SIZE 346.640 BY 160.720 ;
   PIN VGND
@@ -90,6 +90,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN clk
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 4.738000 ;
     PORT
       LAYER Metal4 ;
         RECT 331.090 159.720 331.390 160.720 ;
@@ -115,7 +116,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN ui_in[0]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.498500 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 316.530 159.720 316.830 160.720 ;
@@ -124,7 +125,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN ui_in[1]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 309.250 159.720 309.550 160.720 ;
@@ -133,7 +134,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN ui_in[2]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 301.970 159.720 302.270 160.720 ;
@@ -142,7 +143,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN ui_in[3]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.498500 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 294.690 159.720 294.990 160.720 ;
@@ -151,7 +152,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN ui_in[4]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.498500 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 287.410 159.720 287.710 160.720 ;
@@ -160,7 +161,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN ui_in[5]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 280.130 159.720 280.430 160.720 ;
@@ -169,7 +170,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN ui_in[6]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.498500 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 272.850 159.720 273.150 160.720 ;
@@ -178,7 +179,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN ui_in[7]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 4.408000 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 265.570 159.720 265.870 160.720 ;
@@ -187,6 +188,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_in[0]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 258.290 159.720 258.590 160.720 ;
@@ -195,6 +197,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_in[1]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 251.010 159.720 251.310 160.720 ;
@@ -203,6 +206,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_in[2]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 243.730 159.720 244.030 160.720 ;
@@ -211,6 +215,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_in[3]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 236.450 159.720 236.750 160.720 ;
@@ -219,6 +224,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_in[4]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 229.170 159.720 229.470 160.720 ;
@@ -227,6 +233,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_in[5]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 221.890 159.720 222.190 160.720 ;
@@ -251,7 +258,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_oe[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.536800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 83.570 159.720 83.870 160.720 ;
@@ -260,7 +267,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_oe[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.536800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 76.290 159.720 76.590 160.720 ;
@@ -269,7 +276,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_oe[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.536800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 69.010 159.720 69.310 160.720 ;
@@ -278,7 +285,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_oe[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.536800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 61.730 159.720 62.030 160.720 ;
@@ -287,7 +294,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_oe[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.536800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 54.450 159.720 54.750 160.720 ;
@@ -296,7 +303,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_oe[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.536800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 47.170 159.720 47.470 160.720 ;
@@ -305,7 +312,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_oe[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.536800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 39.890 159.720 40.190 160.720 ;
@@ -314,7 +321,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_oe[7]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.536800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 32.610 159.720 32.910 160.720 ;
@@ -323,8 +330,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_out[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.741000 ;
-    ANTENNADIFFAREA 2.080400 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 141.810 159.720 142.110 160.720 ;
@@ -333,8 +339,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_out[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.741000 ;
-    ANTENNADIFFAREA 4.731200 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 134.530 159.720 134.830 160.720 ;
@@ -343,8 +348,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_out[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.741000 ;
-    ANTENNADIFFAREA 4.731200 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 127.250 159.720 127.550 160.720 ;
@@ -353,8 +357,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_out[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 8.398000 ;
-    ANTENNADIFFAREA 7.096800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 119.970 159.720 120.270 160.720 ;
@@ -363,7 +366,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uio_out[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.182800 ;
+    ANTENNADIFFAREA 0.360800 ;
     PORT
       LAYER Metal4 ;
         RECT 112.690 159.720 112.990 160.720 ;
@@ -399,7 +402,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uo_out[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.986000 ;
+    ANTENNADIFFAREA 5.801400 ;
     PORT
       LAYER Metal4 ;
         RECT 200.050 159.720 200.350 160.720 ;
@@ -408,7 +411,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uo_out[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 4.030500 ;
+    ANTENNADIFFAREA 5.801400 ;
     PORT
       LAYER Metal4 ;
         RECT 192.770 159.720 193.070 160.720 ;
@@ -417,7 +420,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uo_out[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 3.879200 ;
+    ANTENNADIFFAREA 1.601600 ;
     PORT
       LAYER Metal4 ;
         RECT 185.490 159.720 185.790 160.720 ;
@@ -426,7 +429,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uo_out[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 3.240100 ;
+    ANTENNADIFFAREA 1.601600 ;
     PORT
       LAYER Metal4 ;
         RECT 178.210 159.720 178.510 160.720 ;
@@ -435,7 +438,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uo_out[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 3.879200 ;
+    ANTENNADIFFAREA 1.601600 ;
     PORT
       LAYER Metal4 ;
         RECT 170.930 159.720 171.230 160.720 ;
@@ -444,7 +447,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uo_out[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 2.932000 ;
+    ANTENNADIFFAREA 1.601600 ;
     PORT
       LAYER Metal4 ;
         RECT 163.650 159.720 163.950 160.720 ;
@@ -453,7 +456,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uo_out[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 4.030500 ;
+    ANTENNADIFFAREA 1.601600 ;
     PORT
       LAYER Metal4 ;
         RECT 156.370 159.720 156.670 160.720 ;
@@ -462,7 +465,7 @@ MACRO tt_um_pe8sutd_ripple_addsub
   PIN uo_out[7]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.182800 ;
+    ANTENNADIFFAREA 1.601600 ;
     PORT
       LAYER Metal4 ;
         RECT 149.090 159.720 149.390 160.720 ;
@@ -552,9 +555,9 @@ MACRO tt_um_pe8sutd_ripple_addsub
       LAYER Metal1 ;
         RECT 3.360 3.620 343.280 157.100 ;
       LAYER Metal2 ;
-        RECT 19.020 3.730 334.600 157.830 ;
+        RECT 19.020 3.730 340.900 157.830 ;
       LAYER Metal3 ;
-        RECT 18.970 3.780 334.650 157.780 ;
+        RECT 18.970 3.780 340.950 157.780 ;
       LAYER Metal4 ;
         RECT 33.210 159.420 39.590 159.720 ;
         RECT 40.490 159.420 46.870 159.720 ;
@@ -596,23 +599,26 @@ MACRO tt_um_pe8sutd_ripple_addsub
         RECT 302.570 159.420 308.950 159.720 ;
         RECT 309.850 159.420 316.230 159.720 ;
         RECT 317.130 159.420 323.510 159.720 ;
-        RECT 32.620 157.400 324.100 159.420 ;
-        RECT 32.620 127.770 57.450 157.400 ;
-        RECT 59.650 127.770 60.750 157.400 ;
-        RECT 62.950 127.770 96.320 157.400 ;
-        RECT 98.520 127.770 99.620 157.400 ;
-        RECT 101.820 127.770 135.190 157.400 ;
-        RECT 137.390 127.770 138.490 157.400 ;
-        RECT 140.690 127.770 174.060 157.400 ;
-        RECT 176.260 127.770 177.360 157.400 ;
-        RECT 179.560 127.770 212.930 157.400 ;
-        RECT 215.130 127.770 216.230 157.400 ;
-        RECT 218.430 127.770 251.800 157.400 ;
-        RECT 254.000 127.770 255.100 157.400 ;
-        RECT 257.300 127.770 290.670 157.400 ;
-        RECT 292.870 127.770 293.970 157.400 ;
-        RECT 296.170 127.770 324.100 157.400 ;
+        RECT 324.410 159.420 330.790 159.720 ;
+        RECT 331.690 159.420 332.500 159.720 ;
+        RECT 32.620 157.400 332.500 159.420 ;
+        RECT 32.620 29.210 57.450 157.400 ;
+        RECT 59.650 29.210 60.750 157.400 ;
+        RECT 62.950 29.210 96.320 157.400 ;
+        RECT 98.520 29.210 99.620 157.400 ;
+        RECT 101.820 29.210 135.190 157.400 ;
+        RECT 137.390 29.210 138.490 157.400 ;
+        RECT 140.690 29.210 174.060 157.400 ;
+        RECT 176.260 29.210 177.360 157.400 ;
+        RECT 179.560 29.210 212.930 157.400 ;
+        RECT 215.130 29.210 216.230 157.400 ;
+        RECT 218.430 29.210 251.800 157.400 ;
+        RECT 254.000 29.210 255.100 157.400 ;
+        RECT 257.300 29.210 290.670 157.400 ;
+        RECT 292.870 29.210 293.970 157.400 ;
+        RECT 296.170 29.210 329.540 157.400 ;
+        RECT 331.740 29.210 332.500 157.400 ;
   END
-END tt_um_pe8sutd_ripple_addsub
+END tt_um_zijiechow_slf32
 END LIBRARY
 
