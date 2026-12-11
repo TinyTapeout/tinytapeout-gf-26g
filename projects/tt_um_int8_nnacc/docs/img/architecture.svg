@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="846" viewBox="0 0 1300 846" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#24292f"/></marker>
+</defs>
+<rect width="1300" height="846" fill="#ffffff"/>
+<text x="20.00" y="22.00" font-size="18" text-anchor="start" fill="#24292f" font-weight="bold" >tt_um_int8_nnacc — datapath (src/project.v, nnacc_core.v)</text>
+<text x="20.00" y="40.00" font-size="12" text-anchor="start" fill="#57606a" font-weight="normal" >one fully-connected layer per RUN; weights in 4 KiB of on-chip SRAM (4 macros = 4 byte lanes of a 32-bit word); byte-wide host link, async (strobe) or sync (one command per clk)</text>
+<rect x="165.00" y="49.00" width="1125.00" height="761.00" rx="10" fill="none" stroke="#8c959f" stroke-width="1.2" stroke-dasharray="7 4"/>
+<text x="1280.00" y="804.00" font-size="11" text-anchor="end" fill="#57606a" font-weight="normal" >chip</text>
+<rect x="15.00" y="98.00" width="145.00" height="24.00" rx="12" fill="#fff4d6" stroke="#bf8700" stroke-width="1.2" />
+<text x="87.50" y="114.00" font-size="11" text-anchor="middle" fill="#24292f" font-weight="normal" >ui_in[7:0] data</text>
+<rect x="15.00" y="138.00" width="145.00" height="24.00" rx="12" fill="#fff4d6" stroke="#8250df" stroke-width="1.2" />
+<text x="87.50" y="154.00" font-size="11" text-anchor="middle" fill="#24292f" font-weight="normal" >uio_in[3:0] cmd</text>
+<rect x="15.00" y="178.00" width="145.00" height="24.00" rx="12" fill="#fff4d6" stroke="#8250df" stroke-width="1.2" />
+<text x="87.50" y="194.00" font-size="11" text-anchor="middle" fill="#24292f" font-weight="normal" >uio_in[4] strobe / valid</text>
+<rect x="15.00" y="218.00" width="145.00" height="24.00" rx="12" fill="#fff4d6" stroke="#bf8700" stroke-width="1.2" />
+<text x="87.50" y="234.00" font-size="11" text-anchor="middle" fill="#24292f" font-weight="normal" >clk, rst_n</text>
+<rect x="15.00" y="288.00" width="145.00" height="24.00" rx="12" fill="#fff4d6" stroke="#8250df" stroke-width="1.2" />
+<text x="87.50" y="304.00" font-size="11" text-anchor="middle" fill="#24292f" font-weight="normal" >uio_out[5] busy</text>
+<rect x="15.00" y="323.00" width="145.00" height="24.00" rx="12" fill="#fff4d6" stroke="#8250df" stroke-width="1.2" />
+<text x="87.50" y="339.00" font-size="11" text-anchor="middle" fill="#24292f" font-weight="normal" >uio_out[6] done</text>
+<rect x="15.00" y="358.00" width="145.00" height="24.00" rx="12" fill="#fff4d6" stroke="#8250df" stroke-width="1.2" />
+<text x="87.50" y="374.00" font-size="11" text-anchor="middle" fill="#24292f" font-weight="normal" >uio_out[7] err</text>
+<rect x="15.00" y="677.00" width="145.00" height="24.00" rx="12" fill="#fff4d6" stroke="#bf8700" stroke-width="1.2" />
+<text x="87.50" y="693.00" font-size="11" text-anchor="middle" fill="#24292f" font-weight="normal" >uo_out[7:0] dout</text>
+<text x="87.50" y="88.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >host (TT pins)</text>
+<rect x="185.00" y="170.00" width="150.00" height="92.00" rx="6" fill="#fde7e9" stroke="#24292f" stroke-width="1.3" />
+<text x="260.00" y="188.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >link front end</text>
+<text x="260.00" y="206.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >async: 2-FF sync,</text>
+<text x="260.00" y="221.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >strobe rising edge</text>
+<text x="260.00" y="236.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >sync: valid level, every</text>
+<text x="260.00" y="251.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >clk (cfg8 bit0)</text>
+<rect x="355.00" y="75.00" width="210.00" height="180.00" rx="6" fill="#fde7e9" stroke="#24292f" stroke-width="1.3" />
+<text x="460.00" y="93.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >command decoder</text>
+<text x="460.00" y="111.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >1 ADDR_LO · 2 ADDR_HI</text>
+<text x="460.00" y="126.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >3 WR_W · 4 RD_W</text>
+<text x="460.00" y="141.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >5 WR_ACT · 6 RD_ACT</text>
+<text x="460.00" y="156.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >7 WR_CFG · 8 RUN</text>
+<text x="460.00" y="171.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >9 RD_ARGMAX</text>
+<text x="460.00" y="186.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >sync: any mix, one per clk</text>
+<text x="460.00" y="201.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >async: ≥ 3 clk apart</text>
+<rect x="595.00" y="75.00" width="200.00" height="180.00" rx="6" fill="#fde7e9" stroke="#24292f" stroke-width="1.3" />
+<text x="695.00" y="93.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >addr + host cfg</text>
+<text x="695.00" y="111.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >addr[11:0] auto-increment</text>
+<text x="695.00" y="126.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >cfg0..7 (host copy):</text>
+<text x="695.00" y="141.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >wbase[8:0] · nw · n_out</text>
+<text x="695.00" y="156.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >shift · relu · fp4 · bshift</text>
+<text x="695.00" y="171.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >in_off · out_off</text>
+<text x="695.00" y="186.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >WR_CFG during a RUN</text>
+<text x="695.00" y="201.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >sets up the next RUN</text>
+<rect x="825.00" y="75.00" width="175.00" height="160.00" rx="6" fill="#fde7e9" stroke="#24292f" stroke-width="1.3" />
+<text x="912.50" y="93.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >SRAM interface</text>
+<text x="912.50" y="111.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >A[9:0] · D[7:0] · GWEN</text>
+<text x="912.50" y="126.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >CEN[3:0] (one per lane)</text>
+<text x="912.50" y="141.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >launched on the falling</text>
+<text x="912.50" y="156.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >clk edge (½ cycle setup)</text>
+<text x="912.50" y="171.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >RUN reads all 4 lanes;</text>
+<text x="912.50" y="186.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >WR_W / RD_W: 1 lane,</text>
+<text x="912.50" y="201.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >pipelined, one per clk</text>
+<rect x="1030.00" y="75.00" width="245.00" height="40.00" rx="6" fill="#dbe9f8" stroke="#1f4e85" stroke-width="1.3" />
+<text x="1152.50" y="93.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >sram0 · 1024 × 8</text>
+<text x="1152.00" y="108.00" font-size="10.5" text-anchor="middle" fill="#1f4e85" font-weight="normal" >byte lane 0 → Q[7:0]</text>
+<path d="M 1000.0 95.0 L 1030.0 95.0" fill="none" stroke="#1f4e85" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="1030.00" y="122.00" width="245.00" height="40.00" rx="6" fill="#dbe9f8" stroke="#1f4e85" stroke-width="1.3" />
+<text x="1152.50" y="140.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >sram1 · 1024 × 8</text>
+<text x="1152.00" y="155.00" font-size="10.5" text-anchor="middle" fill="#1f4e85" font-weight="normal" >byte lane 1 → Q[15:8]</text>
+<path d="M 1000.0 142.0 L 1030.0 142.0" fill="none" stroke="#1f4e85" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="1030.00" y="169.00" width="245.00" height="40.00" rx="6" fill="#dbe9f8" stroke="#1f4e85" stroke-width="1.3" />
+<text x="1152.50" y="187.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >sram2 · 1024 × 8</text>
+<text x="1152.00" y="202.00" font-size="10.5" text-anchor="middle" fill="#1f4e85" font-weight="normal" >byte lane 2 → Q[23:16]</text>
+<path d="M 1000.0 189.0 L 1030.0 189.0" fill="none" stroke="#1f4e85" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="1030.00" y="216.00" width="245.00" height="40.00" rx="6" fill="#dbe9f8" stroke="#1f4e85" stroke-width="1.3" />
+<text x="1152.50" y="234.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >sram3 · 1024 × 8</text>
+<text x="1152.00" y="249.00" font-size="10.5" text-anchor="middle" fill="#1f4e85" font-weight="normal" >byte lane 3 → Q[31:24]</text>
+<path d="M 1000.0 236.0 L 1030.0 236.0" fill="none" stroke="#1f4e85" stroke-width="1.1" marker-end="url(#arr)"/>
+<rect x="185.00" y="280.00" width="255.00" height="140.00" rx="6" fill="#fde7e9" stroke="#24292f" stroke-width="1.3" />
+<text x="312.50" y="298.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >status · hazard check</text>
+<text x="312.50" y="316.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >busy = RUN | SRAM access</text>
+<text x="312.50" y="331.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >done: set at RUN end</text>
+<text x="312.50" y="346.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >err (sticky), command dropped:</text>
+<text x="312.50" y="361.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >in a RUN: RUN · WR_W · RD_W ·</text>
+<text x="312.50" y="376.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >RD_ACT · RD_ARGMAX, WR_ACT into</text>
+<text x="312.50" y="391.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >I ∪ O or on a copy-back edge</text>
+<text x="312.50" y="406.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >WR_CFG cfg8 bit1 clears err</text>
+<rect x="595.00" y="290.00" width="200.00" height="66.00" rx="6" fill="#fde7e9" stroke="#24292f" stroke-width="1.3" />
+<text x="695.00" y="308.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >working cfg</text>
+<text x="695.00" y="326.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >cfg0..7 copied at the</text>
+<text x="695.00" y="341.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >RUN accept edge</text>
+<path d="M 160.0 110.0 L 172.0 110.0 L 172.0 58.0 L 695.0 58.0 L 695.0 75.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="262.00" y="80.00" font-size="10.5" text-anchor="middle" fill="#24292f" font-weight="normal" >data byte →</text>
+<text x="262.00" y="94.00" font-size="10" text-anchor="middle" fill="#57606a" font-weight="normal" >addr / cfg / SRAM D / act</text>
+<path d="M 160.0 150.0 L 355.0 150.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 160.0 190.0 L 185.0 190.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 335.0 216.0 L 355.0 216.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 565.0 160.0 L 595.0 160.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="580.00" y="154.00" font-size="10.5" text-anchor="middle" fill="#24292f" font-weight="normal" >load</text>
+<path d="M 795.0 120.0 L 825.0 120.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="810.00" y="114.00" font-size="10.5" text-anchor="middle" fill="#24292f" font-weight="normal" >addr</text>
+<path d="M 400.0 255.0 L 400.0 280.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 185.0 300.0 L 160.0 300.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 185.0 335.0 L 160.0 335.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 185.0 370.0 L 160.0 370.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 695.0 255.0 L 695.0 290.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="701.00" y="277.00" font-size="10" text-anchor="start" fill="#24292f" font-weight="normal" >RUN</text>
+<path d="M 595.0 330.0 L 440.0 330.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="517.00" y="324.00" font-size="10" text-anchor="middle" fill="#24292f" font-weight="normal" >I, O windows</text>
+<rect x="185.00" y="492.00" width="140.00" height="130.00" rx="6" fill="#fde7e9" stroke="#24292f" stroke-width="1.3" />
+<text x="255.00" y="510.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >I issue</text>
+<text x="255.00" y="528.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >data words (2 clk</text>
+<text x="255.00" y="543.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >each), then the</text>
+<text x="255.00" y="558.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >row's header word</text>
+<text x="255.00" y="573.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >P = 4·nw + 1 / row</text>
+<rect x="340.00" y="492.00" width="140.00" height="130.00" rx="6" fill="#dbe9f8" stroke="#24292f" stroke-width="1.3" />
+<text x="410.00" y="510.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >M read</text>
+<text x="410.00" y="528.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >macro read (posedge)</text>
+<text x="410.00" y="543.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >act window</text>
+<text x="410.00" y="558.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >→ win_r (4 B)</text>
+<path d="M 325.0 557.0 L 340.0 557.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="495.00" y="492.00" width="140.00" height="130.00" rx="6" fill="#dbe9f8" stroke="#24292f" stroke-width="1.3" />
+<text x="565.00" y="510.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >Q register</text>
+<text x="565.00" y="528.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >q_r ← Q[31:0]</text>
+<text x="565.00" y="543.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >full cycle for</text>
+<text x="565.00" y="558.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >macro clk → Q</text>
+<path d="M 480.0 557.0 L 495.0 557.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="650.00" y="492.00" width="140.00" height="130.00" rx="6" fill="#e3f4df" stroke="#24292f" stroke-width="1.3" />
+<text x="720.00" y="510.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >S digits</text>
+<text x="720.00" y="528.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >4 FP4 or 2 int8</text>
+<text x="720.00" y="543.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >radix-4 digits,</text>
+<text x="720.00" y="558.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >shift-add only,</text>
+<text x="720.00" y="573.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >CSA → sv, cv</text>
+<path d="M 635.0 557.0 L 650.0 557.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="805.00" y="492.00" width="140.00" height="130.00" rx="6" fill="#e3f4df" stroke="#24292f" stroke-width="1.3" />
+<text x="875.00" y="510.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >A accumulate</text>
+<text x="875.00" y="528.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >dot += sv + cv</text>
+<text x="875.00" y="543.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >(11-bit halves,</text>
+<text x="875.00" y="558.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >pending carry)</text>
+<path d="M 790.0 557.0 L 805.0 557.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="960.00" y="492.00" width="140.00" height="130.00" rx="6" fill="#e3f4df" stroke="#24292f" stroke-width="1.3" />
+<text x="1030.00" y="510.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >F requantise</text>
+<text x="1030.00" y="528.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >F = b8 ≪ bshift</text>
+<text x="1030.00" y="543.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >+ rnd + dot · scale,</text>
+<text x="1030.00" y="558.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >carry-save, 2 bits</text>
+<text x="1030.00" y="573.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >/ clk × 4</text>
+<path d="M 945.0 557.0 L 960.0 557.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="1115.00" y="492.00" width="140.00" height="130.00" rx="6" fill="#e3f4df" stroke="#24292f" stroke-width="1.3" />
+<text x="1185.00" y="510.00" font-size="13" text-anchor="middle" fill="#24292f" font-weight="bold" >O output</text>
+<text x="1185.00" y="528.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >≫ shift, ReLU,</text>
+<text x="1185.00" y="543.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >sat8 → q8_r</text>
+<text x="1185.00" y="558.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >obuf insert</text>
+<text x="1185.00" y="573.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >argmax</text>
+<path d="M 1100.0 557.0 L 1115.0 557.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 650.0 356.0 L 650.0 448.0 L 250.0 448.0 L 250.0 492.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="450.00" y="442.00" font-size="10" text-anchor="middle" fill="#24292f" font-weight="normal" >nw, n_out, shift, offsets</text>
+<path d="M 305.0 492.0 L 305.0 463.0 L 912.0 463.0 L 912.0 235.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="820.00" y="458.00" font-size="10" text-anchor="middle" fill="#24292f" font-weight="normal" >row addresses</text>
+<path d="M 1152.0 263.0 L 1152.0 477.0 L 600.0 477.0 L 600.0 492.0" fill="none" stroke="#1f4e85" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="1100.00" y="472.00" font-size="10" text-anchor="middle" fill="#1f4e85" font-weight="normal" >Q[31:0]</text>
+<rect x="340.00" y="658.00" width="200.00" height="60.00" rx="6" fill="#e3f4df" stroke="#24292f" stroke-width="1.3" />
+<text x="440.00" y="676.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >window rotator</text>
+<text x="440.00" y="694.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >6-stage byte rotate → 4 B;</text>
+<text x="440.00" y="709.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >idle: byte 0 = RD_ACT byte</text>
+<rect x="340.00" y="738.00" width="200.00" height="60.00" rx="6" fill="#dbe9f8" stroke="#24292f" stroke-width="1.3" />
+<text x="440.00" y="756.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >act buffer · 64 × int8</text>
+<text x="440.00" y="774.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >1 registered write port:</text>
+<text x="440.00" y="789.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >WR_ACT (hazard-gated) | copy-back</text>
+<rect x="185.00" y="658.00" width="140.00" height="62.00" rx="6" fill="#fde7e9" stroke="#24292f" stroke-width="1.3" />
+<text x="255.00" y="676.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >dout register</text>
+<text x="255.00" y="694.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >RD_ACT (sync L = 2)</text>
+<text x="255.00" y="709.00" font-size="10.5" text-anchor="middle" fill="#57606a" font-weight="normal" >RD_W (L = 3) · argmax</text>
+<rect x="1110.00" y="658.00" width="160.00" height="60.00" rx="6" fill="#dbe9f8" stroke="#24292f" stroke-width="1.3" />
+<text x="1190.00" y="676.00" font-size="12" text-anchor="middle" fill="#24292f" font-weight="bold" >obuf · 16 × int8</text>
+<text x="1190.00" y="694.00" font-size="11" text-anchor="middle" fill="#57606a" font-weight="normal" >shift register</text>
+<path d="M 440.0 738.0 L 440.0 718.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 410.0 658.0 L 410.0 622.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="415.00" y="651.00" font-size="10" text-anchor="start" fill="#24292f" font-weight="normal" >in_off + 4k</text>
+<path d="M 340.0 689.0 L 325.0 689.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 185.0 689.0 L 160.0 689.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 1140.0 622.0 L 1140.0 634.0 L 300.0 634.0 L 300.0 658.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="800.00" y="650.00" font-size="10" text-anchor="middle" fill="#24292f" font-weight="normal" >argmax (RUN end, RD_ARGMAX)</text>
+<path d="M 1185.0 622.0 L 1185.0 658.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="1190.00" y="648.00" font-size="10" text-anchor="start" fill="#24292f" font-weight="normal" >q8</text>
+<path d="M 1190.0 718.0 L 1190.0 778.0 L 540.0 778.0" fill="none" stroke="#24292f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="865.00" y="772.00" font-size="10.5" text-anchor="middle" fill="#24292f" font-weight="normal" >RUN end: obuf → act[out_off + j], j &lt; n_out (other act bytes kept)</text>
+<rect x="520.00" y="820.00" width="16.00" height="14.00" rx="0" fill="#fff4d6" stroke="#bf8700" stroke-width="0.8" />
+<text x="542.00" y="832.00" font-size="11.5" text-anchor="start" fill="#24292f" font-weight="normal" >TT pins</text>
+<rect x="700.00" y="820.00" width="16.00" height="14.00" rx="0" fill="#fde7e9" stroke="#24292f" stroke-width="0.8" />
+<text x="722.00" y="832.00" font-size="11.5" text-anchor="start" fill="#24292f" font-weight="normal" >control / registers</text>
+<rect x="880.00" y="820.00" width="16.00" height="14.00" rx="0" fill="#dbe9f8" stroke="#24292f" stroke-width="0.8" />
+<text x="902.00" y="832.00" font-size="11.5" text-anchor="start" fill="#24292f" font-weight="normal" >storage</text>
+<rect x="1060.00" y="820.00" width="16.00" height="14.00" rx="0" fill="#e3f4df" stroke="#24292f" stroke-width="0.8" />
+<text x="1082.00" y="832.00" font-size="11.5" text-anchor="start" fill="#24292f" font-weight="normal" >arithmetic</text>
+</svg>
