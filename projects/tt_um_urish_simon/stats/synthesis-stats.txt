@@ -1,0 +1,149 @@
+151. Printing statistics.
+
+=== clock_divider_stage ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        4        - wires
+        4        - wire bits
+        3        - public wires
+        3        - public wire bits
+        3        - ports
+        3        - port bits
+        2   72.442 cells
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+        1   63.661   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+
+   Chip area for module '\clock_divider_stage': 72.441600
+     of which used for sequential elements: 63.660800 (87.88%)
+
+=== inverter ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+        2        - wires
+        2        - wire bits
+        2        - public wires
+        2        - public wire bits
+        2        - ports
+        2        - port bits
+        1    8.781 cells
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+
+   Chip area for module '\inverter': 8.780800
+     of which used for sequential elements: 0.000000 (0.00%)
+
+=== tt_um_urish_simon ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1193        - wires
+     1228        - wire bits
+      192        - public wires
+      227        - public wire bits
+        8        - ports
+       43        - port bits
+     1184 2.73E+04 cells
+       32  561.971   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       17  373.184   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        5  120.736   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       18  395.136   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      119  2089.83   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        7   169.03   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        1   30.733   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       32  632.218   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       69  605.875   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      169 1.08E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        3   98.784   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      197 2.16E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       37  568.557   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       15  296.352   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      192  2528.87   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       25   439.04   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       15   329.28   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       31  680.512   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       75  1317.12   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        6  158.054   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        3   65.856   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        6  144.883   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       13  228.301   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        8  175.616   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        7   61.466   gf180mcu_fd_sc_mcu7t5v0__tieh
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__tiel
+       10  285.376   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       56 1.48E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        7  353.427   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+       25        - submodules
+       12        -   clock_divider_stage
+       13        -   inverter
+
+   Chip area for module '\tt_um_urish_simon': 27281.945600
+     of which used for sequential elements: 10758.675200 (39.44%)
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+     1221 2.83E+04 tt_um_urish_simon
+        2   72.442 clock_divider_stage
+        1    8.781 inverter
+
+        +----------Count including submodules.
+        |        +-Area including submodules.
+        |        | 
+     1267        - wires
+     1302        - wire bits
+      254        - public wires
+      289        - public wire bits
+       70        - ports
+      105        - port bits
+        -        - memories
+        -        - memory bits
+        -        - processes
+     1221 2.83E+04 cells
+       32  561.971   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       17  373.184   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        5  120.736   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       18  395.136   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      119  2089.83   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        7   169.03   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        1   30.733   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       32  632.218   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       94  825.395   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      181 1.15E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        3   98.784   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      197 2.16E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       37  568.557   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       15  296.352   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      192  2528.87   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       25   439.04   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       15   329.28   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       31  680.512   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       75  1317.12   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        6  158.054   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        3   65.856   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        6  144.883   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       13  228.301   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        8  175.616   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        7   61.466   gf180mcu_fd_sc_mcu7t5v0__tieh
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__tiel
+       10  285.376   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       56 1.48E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        7  353.427   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+       25   983.45 submodules
+       12  869.299   clock_divider_stage
+       13   114.15   inverter
+
+   Chip area for top module '\tt_um_urish_simon': 28265.395200
+     of which used for sequential elements: 11522.604800 (40.77%)
+
