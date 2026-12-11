@@ -1,0 +1,43 @@
+project:
+  title: "3 × 3-bit Array Multiplier"
+  author: "SongCY96"
+  discord: ""
+  description: "Unsigned 3-bit array multiplier with a six-bit output and selectable hexadecimal display digit."
+  language: "Verilog"
+  clock_hz: 0
+  tiles: "1x1"
+  top_module: "tt_um_songcy96_array_multiplier"
+  source_files:
+    - "project.v"
+    - "half_adder.v"
+    - "full_adder.v"
+    - "array_multiplier.v"
+    - "hex7seg.v"
+
+pinout:
+  ui[0]: "A[0] (LSB)"
+  ui[1]: "A[1]"
+  ui[2]: "A[2] (MSB)"
+  ui[3]: "B[0] (LSB)"
+  ui[4]: "B[1]"
+  ui[5]: "B[2] (MSB)"
+  ui[6]: "Hex digit select (0 low, 1 high)"
+  ui[7]: ""
+  uo[0]: "SEG_A"
+  uo[1]: "SEG_B"
+  uo[2]: "SEG_C"
+  uo[3]: "SEG_D"
+  uo[4]: "SEG_E"
+  uo[5]: "SEG_F"
+  uo[6]: "SEG_G"
+  uo[7]: "Decimal point (off)"
+  uio[0]: "Product[0] (LSB)"
+  uio[1]: "Product[1]"
+  uio[2]: "Product[2]"
+  uio[3]: "Product[3]"
+  uio[4]: "Product[4]"
+  uio[5]: "Product[5] (MSB)"
+  uio[6]: ""
+  uio[7]: ""
+
+yaml_version: 6
