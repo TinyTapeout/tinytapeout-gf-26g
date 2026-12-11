@@ -1,0 +1,67 @@
+146. Printing statistics.
+
+=== tt_um_dice ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      321        - wires
+      356        - wire bits
+       70        - public wires
+      105        - public wire bits
+        8        - ports
+       43        - port bits
+      347 9.81E+03 cells
+        1        -   dice_c0
+        1        -   dice_c1
+        1        -   dice_c2
+        1        -   dice_c3
+        1        -   dice_c4
+        1        -   dice_c5
+        1        -   dice_c6
+        1        -   dice_c7
+        1        -   dice_c8
+        1        -   dice_c9
+        6   105.37   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        9  197.568   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        7   169.03   gf180mcu_fd_sc_mcu7t5v0__and4_1
+        1   21.952   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       15  263.424   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        8  158.054   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       31  272.205   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       49 3.66E+03   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+       12  948.326   gf180mcu_fd_sc_mcu7t5v0__dffsnq_1
+        5   164.64   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       39  428.064   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        3   46.099   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        4   79.027   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+       30  395.136   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       26  456.602   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        1   21.952   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       12  316.109   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        1   17.562   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__or3_1
+       16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
+       12  342.451   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        1   52.685   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       21   553.19   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       14  706.854   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Area for cell type \dice_c0 is unknown!
+   Area for cell type \dice_c1 is unknown!
+   Area for cell type \dice_c2 is unknown!
+   Area for cell type \dice_c3 is unknown!
+   Area for cell type \dice_c4 is unknown!
+   Area for cell type \dice_c5 is unknown!
+   Area for cell type \dice_c6 is unknown!
+   Area for cell type \dice_c7 is unknown!
+   Area for cell type \dice_c8 is unknown!
+   Area for cell type \dice_c9 is unknown!
+
+   Chip area for module '\tt_um_dice': 9805.958400
+     of which used for sequential elements: 4605.529600 (46.97%)
+
