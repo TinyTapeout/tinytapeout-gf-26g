@@ -1,44 +1,46 @@
-118. Printing statistics.
+140. Printing statistics.
 
 === tt_um_dds_sigmadelta ===
 
         +----------Local Count, excluding submodules.
         |        +-Local Area, excluding submodules.
         |        | 
-      632        - wires
-      667        - wire bits
-      104        - public wires
-      139        - public wire bits
+      806        - wires
+      841        - wire bits
+      136        - public wires
+      171        - public wire bits
         8        - ports
        43        - port bits
-      648 1.55E+04 cells
-       29  509.286   gf180mcu_fd_sc_mcu7t5v0__and2_1
-        4   87.808   gf180mcu_fd_sc_mcu7t5v0__and3_1
-        2   43.904   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
-       39  684.902   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
-        3   72.442   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
-       18  355.622   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
-       22  193.178   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
-       96 6.11E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+      822 1.97E+04 cells
+       30  526.848   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        3   65.856   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       49  860.518   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       10  241.472   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       26  513.677   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+       37   324.89   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      128 8.15E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
         1   32.928   gf180mcu_fd_sc_mcu7t5v0__mux2_2
-       80   878.08   gf180mcu_fd_sc_mcu7t5v0__nand2_1
-       18  276.595   gf180mcu_fd_sc_mcu7t5v0__nand3_1
-      120 1.58E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
-        1   17.562   gf180mcu_fd_sc_mcu7t5v0__nor3_1
-        6  131.712   gf180mcu_fd_sc_mcu7t5v0__oai211_1
-      101 1.77E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
-        1   26.342   gf180mcu_fd_sc_mcu7t5v0__oai221_1
-        2   43.904   gf180mcu_fd_sc_mcu7t5v0__oai22_1
-        6  144.883   gf180mcu_fd_sc_mcu7t5v0__oai31_1
-        1   26.342   gf180mcu_fd_sc_mcu7t5v0__oai32_1
-       10  175.616   gf180mcu_fd_sc_mcu7t5v0__or2_1
+      110  1207.36   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       27  414.893   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        2   39.514   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      149 1.96E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+        6   105.37   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      118 2.07E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       14  245.862   gf180mcu_fd_sc_mcu7t5v0__or2_1
         1   21.952   gf180mcu_fd_sc_mcu7t5v0__or3_1
-       16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
-       18  513.677   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
-        2   105.37   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
-       43 1.13E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        4   35.123   gf180mcu_fd_sc_mcu7t5v0__tieh
+        8   70.246   gf180mcu_fd_sc_mcu7t5v0__tiel
+       16  456.602   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        3  158.054   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       50  1317.12   gf180mcu_fd_sc_mcu7t5v0__xor2_1
         8  403.917   gf180mcu_fd_sc_mcu7t5v0__xor3_1
 
-   Chip area for module '\tt_um_dds_sigmadelta': 15484.940800
-     of which used for sequential elements: 6111.436800 (39.47%)
+   Chip area for module '\tt_um_dds_sigmadelta': 19728.262400
+     of which used for sequential elements: 8148.582400 (41.30%)
 
