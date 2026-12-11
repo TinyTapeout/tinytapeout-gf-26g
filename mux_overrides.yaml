@@ -1,7 +1,15 @@
 tt:
-  analog: []
+  analog:
+    - mux_id: [ 10 ]
+      pins:
+        0:   978500
+        1:  1189500
+        2:  1400500
+        3:  1611500
+        4:  1822500
+        5:  2033500
   huge_modules:
-    mux_id: []
+    mux_id: [ 14 ]
   logo:
     tt_logo_corner_tr: null
     tt_logo_corner_vensa:
