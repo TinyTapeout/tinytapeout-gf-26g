@@ -2,9 +2,9 @@ VERSION 5.7 ;
   NOWIREEXTENSIONATPIN ON ;
   DIVIDERCHAR "/" ;
   BUSBITCHARS "[]" ;
-MACRO tt_um_monkasamuel_vga_test_pattern
+MACRO tt_um_monkasamuel_video_probe_max
   CLASS BLOCK ;
-  FOREIGN tt_um_monkasamuel_vga_test_pattern ;
+  FOREIGN tt_um_monkasamuel_video_probe_max ;
   ORIGIN 0.000 0.000 ;
   SIZE 346.640 BY 160.720 ;
   PIN VGND
@@ -107,7 +107,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN rst_n
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
+    ANTENNAGATEAREA 0.498500 ;
     PORT
       LAYER Metal4 ;
         RECT 323.810 159.720 324.110 160.720 ;
@@ -116,7 +116,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN ui_in[0]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
+    ANTENNAGATEAREA 1.102000 ;
     PORT
       LAYER Metal4 ;
         RECT 316.530 159.720 316.830 160.720 ;
@@ -125,7 +125,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN ui_in[1]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
+    ANTENNAGATEAREA 0.498500 ;
     PORT
       LAYER Metal4 ;
         RECT 309.250 159.720 309.550 160.720 ;
@@ -134,6 +134,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN ui_in[2]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 301.970 159.720 302.270 160.720 ;
@@ -142,6 +143,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN ui_in[3]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 294.690 159.720 294.990 160.720 ;
@@ -150,6 +152,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN ui_in[4]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 287.410 159.720 287.710 160.720 ;
@@ -158,6 +161,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN ui_in[5]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 280.130 159.720 280.430 160.720 ;
@@ -166,6 +170,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN ui_in[6]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 272.850 159.720 273.150 160.720 ;
@@ -174,6 +179,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN ui_in[7]
     DIRECTION INPUT ;
     USE SIGNAL ;
+    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 265.570 159.720 265.870 160.720 ;
@@ -246,7 +252,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_oe[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 0.536800 ;
     PORT
       LAYER Metal4 ;
         RECT 83.570 159.720 83.870 160.720 ;
@@ -255,7 +261,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_oe[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 0.536800 ;
     PORT
       LAYER Metal4 ;
         RECT 76.290 159.720 76.590 160.720 ;
@@ -264,7 +270,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_oe[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 0.536800 ;
     PORT
       LAYER Metal4 ;
         RECT 69.010 159.720 69.310 160.720 ;
@@ -273,7 +279,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_oe[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 0.536800 ;
     PORT
       LAYER Metal4 ;
         RECT 61.730 159.720 62.030 160.720 ;
@@ -282,7 +288,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_oe[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 0.536800 ;
     PORT
       LAYER Metal4 ;
         RECT 54.450 159.720 54.750 160.720 ;
@@ -291,7 +297,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_oe[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 0.536800 ;
     PORT
       LAYER Metal4 ;
         RECT 47.170 159.720 47.470 160.720 ;
@@ -300,7 +306,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_oe[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 0.536800 ;
     PORT
       LAYER Metal4 ;
         RECT 39.890 159.720 40.190 160.720 ;
@@ -309,7 +315,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_oe[7]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 0.536800 ;
     PORT
       LAYER Metal4 ;
         RECT 32.610 159.720 32.910 160.720 ;
@@ -318,7 +324,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_out[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 141.810 159.720 142.110 160.720 ;
@@ -327,7 +333,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_out[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 134.530 159.720 134.830 160.720 ;
@@ -336,7 +342,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_out[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 127.250 159.720 127.550 160.720 ;
@@ -345,7 +351,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_out[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 119.970 159.720 120.270 160.720 ;
@@ -354,7 +360,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_out[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 112.690 159.720 112.990 160.720 ;
@@ -363,7 +369,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_out[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 105.410 159.720 105.710 160.720 ;
@@ -372,7 +378,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_out[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 98.130 159.720 98.430 160.720 ;
@@ -381,7 +387,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uio_out[7]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 0.360800 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 90.850 159.720 91.150 160.720 ;
@@ -426,7 +432,7 @@ MACRO tt_um_monkasamuel_vga_test_pattern
   PIN uo_out[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 2.059200 ;
+    ANTENNADIFFAREA 2.932000 ;
     PORT
       LAYER Metal4 ;
         RECT 170.930 159.720 171.230 160.720 ;
@@ -543,10 +549,11 @@ MACRO tt_um_monkasamuel_vga_test_pattern
       LAYER Metal1 ;
         RECT 3.360 3.620 343.280 157.100 ;
       LAYER Metal2 ;
-        RECT 19.020 3.730 334.600 159.510 ;
+        RECT 5.180 3.730 341.460 160.070 ;
       LAYER Metal3 ;
-        RECT 18.970 3.780 334.650 159.460 ;
+        RECT 5.130 3.780 341.510 160.020 ;
       LAYER Metal4 ;
+        RECT 16.940 159.420 32.310 159.720 ;
         RECT 33.210 159.420 39.590 159.720 ;
         RECT 40.490 159.420 46.870 159.720 ;
         RECT 47.770 159.420 54.150 159.720 ;
@@ -588,23 +595,25 @@ MACRO tt_um_monkasamuel_vga_test_pattern
         RECT 309.850 159.420 316.230 159.720 ;
         RECT 317.130 159.420 323.510 159.720 ;
         RECT 324.410 159.420 330.790 159.720 ;
-        RECT 32.620 157.400 331.380 159.420 ;
-        RECT 32.620 88.010 57.450 157.400 ;
-        RECT 59.650 88.010 60.750 157.400 ;
-        RECT 62.950 88.010 96.320 157.400 ;
-        RECT 98.520 88.010 99.620 157.400 ;
-        RECT 101.820 88.010 135.190 157.400 ;
-        RECT 137.390 88.010 138.490 157.400 ;
-        RECT 140.690 88.010 174.060 157.400 ;
-        RECT 176.260 88.010 177.360 157.400 ;
-        RECT 179.560 88.010 212.930 157.400 ;
-        RECT 215.130 88.010 216.230 157.400 ;
-        RECT 218.430 88.010 251.800 157.400 ;
-        RECT 254.000 88.010 255.100 157.400 ;
-        RECT 257.300 88.010 290.670 157.400 ;
-        RECT 292.870 88.010 293.970 157.400 ;
-        RECT 296.170 88.010 329.540 157.400 ;
+        RECT 16.940 157.400 331.380 159.420 ;
+        RECT 16.940 51.050 18.580 157.400 ;
+        RECT 20.780 51.050 21.880 157.400 ;
+        RECT 24.080 51.050 57.450 157.400 ;
+        RECT 59.650 51.050 60.750 157.400 ;
+        RECT 62.950 51.050 96.320 157.400 ;
+        RECT 98.520 51.050 99.620 157.400 ;
+        RECT 101.820 51.050 135.190 157.400 ;
+        RECT 137.390 51.050 138.490 157.400 ;
+        RECT 140.690 51.050 174.060 157.400 ;
+        RECT 176.260 51.050 177.360 157.400 ;
+        RECT 179.560 51.050 212.930 157.400 ;
+        RECT 215.130 51.050 216.230 157.400 ;
+        RECT 218.430 51.050 251.800 157.400 ;
+        RECT 254.000 51.050 255.100 157.400 ;
+        RECT 257.300 51.050 290.670 157.400 ;
+        RECT 292.870 51.050 293.970 157.400 ;
+        RECT 296.170 51.050 329.540 157.400 ;
   END
-END tt_um_monkasamuel_vga_test_pattern
+END tt_um_monkasamuel_video_probe_max
 END LIBRARY
 
