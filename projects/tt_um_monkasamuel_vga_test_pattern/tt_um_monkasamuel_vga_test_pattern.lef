@@ -2,9 +2,9 @@ VERSION 5.7 ;
   NOWIREEXTENSIONATPIN ON ;
   DIVIDERCHAR "/" ;
   BUSBITCHARS "[]" ;
-MACRO tt_um_monkasamuel_charger
+MACRO tt_um_monkasamuel_vga_test_pattern
   CLASS BLOCK ;
-  FOREIGN tt_um_monkasamuel_charger ;
+  FOREIGN tt_um_monkasamuel_vga_test_pattern ;
   ORIGIN 0.000 0.000 ;
   SIZE 346.640 BY 160.720 ;
   PIN VGND
@@ -134,7 +134,6 @@ MACRO tt_um_monkasamuel_charger
   PIN ui_in[2]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 301.970 159.720 302.270 160.720 ;
@@ -143,7 +142,6 @@ MACRO tt_um_monkasamuel_charger
   PIN ui_in[3]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 294.690 159.720 294.990 160.720 ;
@@ -152,7 +150,6 @@ MACRO tt_um_monkasamuel_charger
   PIN ui_in[4]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 287.410 159.720 287.710 160.720 ;
@@ -161,7 +158,6 @@ MACRO tt_um_monkasamuel_charger
   PIN ui_in[5]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 280.130 159.720 280.430 160.720 ;
@@ -170,7 +166,6 @@ MACRO tt_um_monkasamuel_charger
   PIN ui_in[6]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 272.850 159.720 273.150 160.720 ;
@@ -179,7 +174,6 @@ MACRO tt_um_monkasamuel_charger
   PIN ui_in[7]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 265.570 159.720 265.870 160.720 ;
@@ -188,7 +182,6 @@ MACRO tt_um_monkasamuel_charger
   PIN uio_in[0]
     DIRECTION INPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.396000 ;
     PORT
       LAYER Metal4 ;
         RECT 258.290 159.720 258.590 160.720 ;
@@ -397,7 +390,7 @@ MACRO tt_um_monkasamuel_charger
   PIN uo_out[0]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.182800 ;
+    ANTENNADIFFAREA 3.879200 ;
     PORT
       LAYER Metal4 ;
         RECT 200.050 159.720 200.350 160.720 ;
@@ -406,7 +399,7 @@ MACRO tt_um_monkasamuel_charger
   PIN uo_out[1]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.182800 ;
+    ANTENNADIFFAREA 3.879200 ;
     PORT
       LAYER Metal4 ;
         RECT 192.770 159.720 193.070 160.720 ;
@@ -415,8 +408,7 @@ MACRO tt_um_monkasamuel_charger
   PIN uo_out[2]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 0.741000 ;
-    ANTENNADIFFAREA 1.071900 ;
+    ANTENNADIFFAREA 3.879200 ;
     PORT
       LAYER Metal4 ;
         RECT 185.490 159.720 185.790 160.720 ;
@@ -425,7 +417,7 @@ MACRO tt_um_monkasamuel_charger
   PIN uo_out[3]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNADIFFAREA 1.986000 ;
+    ANTENNADIFFAREA 1.182800 ;
     PORT
       LAYER Metal4 ;
         RECT 178.210 159.720 178.510 160.720 ;
@@ -434,8 +426,7 @@ MACRO tt_um_monkasamuel_charger
   PIN uo_out[4]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 7.043000 ;
-    ANTENNADIFFAREA 2.604400 ;
+    ANTENNADIFFAREA 2.059200 ;
     PORT
       LAYER Metal4 ;
         RECT 170.930 159.720 171.230 160.720 ;
@@ -444,8 +435,7 @@ MACRO tt_um_monkasamuel_charger
   PIN uo_out[5]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 4.408000 ;
-    ANTENNADIFFAREA 2.604400 ;
+    ANTENNADIFFAREA 3.879200 ;
     PORT
       LAYER Metal4 ;
         RECT 163.650 159.720 163.950 160.720 ;
@@ -454,8 +444,7 @@ MACRO tt_um_monkasamuel_charger
   PIN uo_out[6]
     DIRECTION OUTPUT ;
     USE SIGNAL ;
-    ANTENNAGATEAREA 4.804000 ;
-    ANTENNADIFFAREA 2.604400 ;
+    ANTENNADIFFAREA 3.879200 ;
     PORT
       LAYER Metal4 ;
         RECT 156.370 159.720 156.670 160.720 ;
@@ -554,9 +543,9 @@ MACRO tt_um_monkasamuel_charger
       LAYER Metal1 ;
         RECT 3.360 3.620 343.280 157.100 ;
       LAYER Metal2 ;
-        RECT 19.020 3.730 341.460 158.950 ;
+        RECT 19.020 3.730 334.600 159.510 ;
       LAYER Metal3 ;
-        RECT 18.970 3.780 341.510 159.460 ;
+        RECT 18.970 3.780 334.650 159.460 ;
       LAYER Metal4 ;
         RECT 33.210 159.420 39.590 159.720 ;
         RECT 40.490 159.420 46.870 159.720 ;
@@ -600,22 +589,22 @@ MACRO tt_um_monkasamuel_charger
         RECT 317.130 159.420 323.510 159.720 ;
         RECT 324.410 159.420 330.790 159.720 ;
         RECT 32.620 157.400 331.380 159.420 ;
-        RECT 32.620 45.450 57.450 157.400 ;
-        RECT 59.650 45.450 60.750 157.400 ;
-        RECT 62.950 45.450 96.320 157.400 ;
-        RECT 98.520 45.450 99.620 157.400 ;
-        RECT 101.820 45.450 135.190 157.400 ;
-        RECT 137.390 45.450 138.490 157.400 ;
-        RECT 140.690 45.450 174.060 157.400 ;
-        RECT 176.260 45.450 177.360 157.400 ;
-        RECT 179.560 45.450 212.930 157.400 ;
-        RECT 215.130 45.450 216.230 157.400 ;
-        RECT 218.430 45.450 251.800 157.400 ;
-        RECT 254.000 45.450 255.100 157.400 ;
-        RECT 257.300 45.450 290.670 157.400 ;
-        RECT 292.870 45.450 293.970 157.400 ;
-        RECT 296.170 45.450 329.540 157.400 ;
+        RECT 32.620 88.010 57.450 157.400 ;
+        RECT 59.650 88.010 60.750 157.400 ;
+        RECT 62.950 88.010 96.320 157.400 ;
+        RECT 98.520 88.010 99.620 157.400 ;
+        RECT 101.820 88.010 135.190 157.400 ;
+        RECT 137.390 88.010 138.490 157.400 ;
+        RECT 140.690 88.010 174.060 157.400 ;
+        RECT 176.260 88.010 177.360 157.400 ;
+        RECT 179.560 88.010 212.930 157.400 ;
+        RECT 215.130 88.010 216.230 157.400 ;
+        RECT 218.430 88.010 251.800 157.400 ;
+        RECT 254.000 88.010 255.100 157.400 ;
+        RECT 257.300 88.010 290.670 157.400 ;
+        RECT 292.870 88.010 293.970 157.400 ;
+        RECT 296.170 88.010 329.540 157.400 ;
   END
-END tt_um_monkasamuel_charger
+END tt_um_monkasamuel_vga_test_pattern
 END LIBRARY
 
