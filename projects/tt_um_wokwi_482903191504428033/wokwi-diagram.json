@@ -1,0 +1,2240 @@
+{
+  "version": 1,
+  "author": "BCD to 7-segment decoder",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-vcc",
+      "id": "vcc1",
+      "top": -60,
+      "left": -420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gnd",
+      "id": "gnd1",
+      "top": 420,
+      "left": -420,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-dip-switch-8",
+      "id": "sw1",
+      "top": 15.5,
+      "left": -363.3,
+      "rotate": 90,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 243.95,
+      "left": -451.2,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 272.75,
+      "left": -451.2,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 301.55,
+      "left": -451.2,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": 330.35,
+      "left": -441.6,
+      "attrs": {
+        "value": "10000"
+      }
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "not_A",
+      "top": 163,
+      "left": -200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "not_B",
+      "top": 223,
+      "left": -200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "not_C",
+      "top": 283,
+      "left": -200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-not",
+      "id": "not_D",
+      "top": 343,
+      "left": -200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m0_p",
+      "top": 20,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m0_q",
+      "top": 80,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m0",
+      "top": 50,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m1_p",
+      "top": 150,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m1_q",
+      "top": 210,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m1",
+      "top": 180,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m2_p",
+      "top": 280,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m2_q",
+      "top": 340,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m2",
+      "top": 310,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m3_p",
+      "top": 410,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m3_q",
+      "top": 470,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m3",
+      "top": 440,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m4_p",
+      "top": 540,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m4_q",
+      "top": 600,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m4",
+      "top": 570,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m5_p",
+      "top": 670,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m5_q",
+      "top": 730,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m5",
+      "top": 700,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m6_p",
+      "top": 800,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m6_q",
+      "top": 860,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m6",
+      "top": 830,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m7_p",
+      "top": 930,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m7_q",
+      "top": 990,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m7",
+      "top": 960,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m8_p",
+      "top": 1060,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m8_q",
+      "top": 1120,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m8",
+      "top": 1090,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m9_p",
+      "top": 1190,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m9_q",
+      "top": 1250,
+      "left": 40,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-and-2",
+      "id": "m9",
+      "top": 1220,
+      "left": 200,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_a_0_0",
+      "top": 40.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_a_0_1",
+      "top": 96.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_a_0_2",
+      "top": 152.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_a_0_3",
+      "top": 208.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_a_1_0",
+      "top": 67.2,
+      "left": 691.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_a_1_1",
+      "top": 182.4,
+      "left": 691.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_a_2_0",
+      "top": 124.8,
+      "left": 1046.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_b_0_0",
+      "top": 304.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_b_0_1",
+      "top": 360.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_b_0_2",
+      "top": 416.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_b_0_3",
+      "top": 470.4,
+      "left": 576,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_b_1_0",
+      "top": 336,
+      "left": 720,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_b_1_1",
+      "top": 441.6,
+      "left": 758.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_b_2_0",
+      "top": 364.8,
+      "left": 1056,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_c_0_0",
+      "top": 568.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_c_0_1",
+      "top": 624.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_c_0_2",
+      "top": 680.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_c_0_3",
+      "top": 736.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_c_1_0",
+      "top": 595.2,
+      "left": 700.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_c_1_1",
+      "top": 710.4,
+      "left": 710.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_c_2_0",
+      "top": 604.8,
+      "left": 854.4,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_c_3_0",
+      "top": 768,
+      "left": 1075.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_d_0_0",
+      "top": 888.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_d_0_1",
+      "top": 944.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_d_0_2",
+      "top": 1000.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_d_1_0",
+      "top": 912,
+      "left": 739.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_d_1_1",
+      "top": 1036.8,
+      "left": 691.2,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_d_2_0",
+      "top": 969.6,
+      "left": 940.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_e_0_0",
+      "top": 1152.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_e_0_1",
+      "top": 1208.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_e_1_0",
+      "top": 1180.8,
+      "left": 748.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_f_0_0",
+      "top": 1304.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_f_0_1",
+      "top": 1360.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_f_0_2",
+      "top": 1416.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_f_1_0",
+      "top": 1334.4,
+      "left": 729.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_f_2_0",
+      "top": 1382.4,
+      "left": 960,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_g_0_0",
+      "top": 1512.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_g_0_1",
+      "top": 1568.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_g_0_2",
+      "top": 1624.3,
+      "left": 520,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_g_1_0",
+      "top": 1536,
+      "left": 729.6,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_g_1_1",
+      "top": 1680,
+      "left": 768,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-gate-or-2",
+      "id": "or_g_2_0",
+      "top": 1612.8,
+      "left": 988.8,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-7segment",
+      "id": "seg1",
+      "top": 878.58,
+      "left": 1339.48,
+      "attrs": {
+        "common": "cathode"
+      }
+    },
+    {
+      "type": "board-tt-block-input",
+      "id": "ttin",
+      "top": -250,
+      "left": -235,
+      "attrs": {
+        "verilogRole": "input"
+      }
+    },
+    {
+      "type": "board-tt-block-output",
+      "id": "ttout",
+      "top": 850,
+      "left": 1160,
+      "attrs": {
+        "verilogRole": "output"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "vcc1:VCC",
+      "sw1:1a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "vcc1:VCC",
+      "sw1:2a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "vcc1:VCC",
+      "sw1:3a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "vcc1:VCC",
+      "sw1:4a",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "r1:1",
+      "sw1:1b",
+      "gray",
+      [
+        "v-144",
+        "h153.9"
+      ]
+    ],
+    [
+      "r1:2",
+      "gnd1:GND",
+      "black",
+      [
+        "h8.4",
+        "v170.4"
+      ]
+    ],
+    [
+      "r2:1",
+      "sw1:2b",
+      "gray",
+      [
+        "v-182.4",
+        "h153.9"
+      ]
+    ],
+    [
+      "r2:2",
+      "gnd1:GND",
+      "black",
+      [
+        "h8.4",
+        "v141.6"
+      ]
+    ],
+    [
+      "r3:1",
+      "sw1:3b",
+      "gray",
+      [
+        "v-192",
+        "h153.9"
+      ]
+    ],
+    [
+      "r3:2",
+      "gnd1:GND",
+      "black",
+      [
+        "h8.4",
+        "v112.8"
+      ]
+    ],
+    [
+      "r4:1",
+      "sw1:4b",
+      "gray",
+      [
+        "v-211.2",
+        "h144.3"
+      ]
+    ],
+    [
+      "r4:2",
+      "gnd1:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "not_A:IN",
+      "saddlebrown",
+      [
+        "h8.0",
+        "v77.4"
+      ]
+    ],
+    [
+      "ttin:IN1",
+      "not_B:IN",
+      "teal",
+      [
+        "h14.0",
+        "v147.0"
+      ]
+    ],
+    [
+      "ttin:IN2",
+      "not_C:IN",
+      "crimson",
+      [
+        "h20.0",
+        "v187.8"
+      ]
+    ],
+    [
+      "ttin:IN3",
+      "not_D:IN",
+      "olive",
+      [
+        "h26.0",
+        "v238.2"
+      ]
+    ],
+    [
+      "not_D:OUT",
+      "m0_p:A",
+      "slategray",
+      [
+        "h132",
+        "v-332.6"
+      ]
+    ],
+    [
+      "not_C:OUT",
+      "m0_p:B",
+      "deeppink",
+      [
+        "h100",
+        "v-253.4"
+      ]
+    ],
+    [
+      "not_B:OUT",
+      "m0_q:A",
+      "navy",
+      [
+        "h68",
+        "v-152.6"
+      ]
+    ],
+    [
+      "not_A:OUT",
+      "m0_q:B",
+      "sienna",
+      [
+        "h36",
+        "v-73.4"
+      ]
+    ],
+    [
+      "m0_p:OUT",
+      "m0:A",
+      "black",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m0_q:OUT",
+      "m0:B",
+      "black",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "not_D:OUT",
+      "m1_p:A",
+      "slategray",
+      [
+        "h132",
+        "v-202.6"
+      ]
+    ],
+    [
+      "not_C:OUT",
+      "m1_p:B",
+      "deeppink",
+      [
+        "h100",
+        "v-123.4"
+      ]
+    ],
+    [
+      "not_B:OUT",
+      "m1_q:A",
+      "navy",
+      [
+        "h68",
+        "v-22.6"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "m1_q:B",
+      "saddlebrown",
+      [
+        "h154.3",
+        "v134.1"
+      ]
+    ],
+    [
+      "m1_p:OUT",
+      "m1:A",
+      "dimgray",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m1_q:OUT",
+      "m1:B",
+      "dimgray",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "not_D:OUT",
+      "m2_p:A",
+      "slategray",
+      [
+        "h132",
+        "v-72.6"
+      ]
+    ],
+    [
+      "not_C:OUT",
+      "m2_p:B",
+      "deeppink",
+      [
+        "h100",
+        "v6.6"
+      ]
+    ],
+    [
+      "ttin:IN1",
+      "m2_q:A",
+      "teal",
+      [
+        "h186.3",
+        "v254.5"
+      ]
+    ],
+    [
+      "not_A:OUT",
+      "m2_q:B",
+      "sienna",
+      [
+        "h36",
+        "v186.6"
+      ]
+    ],
+    [
+      "m2_p:OUT",
+      "m2:A",
+      "maroon",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m2_q:OUT",
+      "m2:B",
+      "maroon",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "not_D:OUT",
+      "m3_p:A",
+      "slategray",
+      [
+        "h132",
+        "v57.4"
+      ]
+    ],
+    [
+      "not_C:OUT",
+      "m3_p:B",
+      "deeppink",
+      [
+        "h100",
+        "v136.6"
+      ]
+    ],
+    [
+      "ttin:IN1",
+      "m3_q:A",
+      "teal",
+      [
+        "h186.3",
+        "v384.5"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "m3_q:B",
+      "saddlebrown",
+      [
+        "h154.3",
+        "v394.1"
+      ]
+    ],
+    [
+      "m3_p:OUT",
+      "m3:A",
+      "indigo",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m3_q:OUT",
+      "m3:B",
+      "indigo",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "not_D:OUT",
+      "m4_p:A",
+      "slategray",
+      [
+        "h132",
+        "v187.4"
+      ]
+    ],
+    [
+      "ttin:IN2",
+      "m4_p:B",
+      "crimson",
+      [
+        "h218.3",
+        "v454.4"
+      ]
+    ],
+    [
+      "not_B:OUT",
+      "m4_q:A",
+      "navy",
+      [
+        "h68",
+        "v367.4"
+      ]
+    ],
+    [
+      "not_A:OUT",
+      "m4_q:B",
+      "sienna",
+      [
+        "h36",
+        "v446.6"
+      ]
+    ],
+    [
+      "m4_p:OUT",
+      "m4:A",
+      "darkcyan",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m4_q:OUT",
+      "m4:B",
+      "darkcyan",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "not_D:OUT",
+      "m5_p:A",
+      "slategray",
+      [
+        "h132",
+        "v317.4"
+      ]
+    ],
+    [
+      "ttin:IN2",
+      "m5_p:B",
+      "crimson",
+      [
+        "h218.3",
+        "v584.4"
+      ]
+    ],
+    [
+      "not_B:OUT",
+      "m5_q:A",
+      "navy",
+      [
+        "h68",
+        "v497.4"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "m5_q:B",
+      "saddlebrown",
+      [
+        "h154.3",
+        "v654.0"
+      ]
+    ],
+    [
+      "m5_p:OUT",
+      "m5:A",
+      "chocolate",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m5_q:OUT",
+      "m5:B",
+      "chocolate",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "not_D:OUT",
+      "m6_p:A",
+      "slategray",
+      [
+        "h132",
+        "v447.4"
+      ]
+    ],
+    [
+      "ttin:IN2",
+      "m6_p:B",
+      "crimson",
+      [
+        "h218.3",
+        "v714.4"
+      ]
+    ],
+    [
+      "ttin:IN1",
+      "m6_q:A",
+      "teal",
+      [
+        "h186.3",
+        "v774.5"
+      ]
+    ],
+    [
+      "not_A:OUT",
+      "m6_q:B",
+      "sienna",
+      [
+        "h36",
+        "v706.6"
+      ]
+    ],
+    [
+      "m6_p:OUT",
+      "m6:A",
+      "mediumvioletred",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m6_q:OUT",
+      "m6:B",
+      "mediumvioletred",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "not_D:OUT",
+      "m7_p:A",
+      "slategray",
+      [
+        "h132",
+        "v577.4"
+      ]
+    ],
+    [
+      "ttin:IN2",
+      "m7_p:B",
+      "crimson",
+      [
+        "h218.3",
+        "v844.4"
+      ]
+    ],
+    [
+      "ttin:IN1",
+      "m7_q:A",
+      "teal",
+      [
+        "h186.3",
+        "v904.5"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "m7_q:B",
+      "saddlebrown",
+      [
+        "h154.3",
+        "v914.0"
+      ]
+    ],
+    [
+      "m7_p:OUT",
+      "m7:A",
+      "darkolivegreen",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m7_q:OUT",
+      "m7:B",
+      "darkolivegreen",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "ttin:IN3",
+      "m8_p:A",
+      "olive",
+      [
+        "h250.3",
+        "v945.6"
+      ]
+    ],
+    [
+      "not_C:OUT",
+      "m8_p:B",
+      "deeppink",
+      [
+        "h100",
+        "v786.6"
+      ]
+    ],
+    [
+      "not_B:OUT",
+      "m8_q:A",
+      "navy",
+      [
+        "h68",
+        "v887.4"
+      ]
+    ],
+    [
+      "not_A:OUT",
+      "m8_q:B",
+      "sienna",
+      [
+        "h36",
+        "v966.6"
+      ]
+    ],
+    [
+      "m8_p:OUT",
+      "m8:A",
+      "steelblue",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m8_q:OUT",
+      "m8:B",
+      "steelblue",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "ttin:IN3",
+      "m9_p:A",
+      "olive",
+      [
+        "h250.3",
+        "v1075.6"
+      ]
+    ],
+    [
+      "not_C:OUT",
+      "m9_p:B",
+      "deeppink",
+      [
+        "h100",
+        "v916.6"
+      ]
+    ],
+    [
+      "not_B:OUT",
+      "m9_q:A",
+      "navy",
+      [
+        "h68",
+        "v1017.4"
+      ]
+    ],
+    [
+      "ttin:IN0",
+      "m9_q:B",
+      "saddlebrown",
+      [
+        "h154.3",
+        "v1174.0"
+      ]
+    ],
+    [
+      "m9_p:OUT",
+      "m9:A",
+      "firebrick",
+      [
+        "h16",
+        "v20.4"
+      ]
+    ],
+    [
+      "m9_q:OUT",
+      "m9:B",
+      "firebrick",
+      [
+        "h24",
+        "v-20.4"
+      ]
+    ],
+    [
+      "m0:OUT",
+      "or_a_0_0:A",
+      "black",
+      [
+        "h42",
+        "v-19.3"
+      ]
+    ],
+    [
+      "m2:OUT",
+      "or_a_0_0:B",
+      "maroon",
+      [
+        "h74",
+        "v-260.1"
+      ]
+    ],
+    [
+      "m3:OUT",
+      "or_a_0_1:A",
+      "indigo",
+      [
+        "h90",
+        "v-353.3"
+      ]
+    ],
+    [
+      "m5:OUT",
+      "or_a_0_1:B",
+      "chocolate",
+      [
+        "h122",
+        "v-594.1"
+      ]
+    ],
+    [
+      "m6:OUT",
+      "or_a_0_2:A",
+      "mediumvioletred",
+      [
+        "h138",
+        "v-687.3"
+      ]
+    ],
+    [
+      "m7:OUT",
+      "or_a_0_2:B",
+      "darkolivegreen",
+      [
+        "h154",
+        "v-798.1"
+      ]
+    ],
+    [
+      "m8:OUT",
+      "or_a_0_3:A",
+      "steelblue",
+      [
+        "h170",
+        "v-891.3"
+      ]
+    ],
+    [
+      "m9:OUT",
+      "or_a_0_3:B",
+      "firebrick",
+      [
+        "h186",
+        "v-1002.1"
+      ]
+    ],
+    [
+      "or_a_0_0:OUT",
+      "or_a_1_0:A",
+      "red",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_a_0_1:OUT",
+      "or_a_1_0:B",
+      "red",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_a_0_2:OUT",
+      "or_a_1_1:A",
+      "red",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_a_0_3:OUT",
+      "or_a_1_1:B",
+      "red",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_a_1_0:OUT",
+      "or_a_2_0:A",
+      "red",
+      [
+        "h60",
+        "v46.4"
+      ]
+    ],
+    [
+      "or_a_1_1:OUT",
+      "or_a_2_0:B",
+      "red",
+      [
+        "h54",
+        "v-46.4"
+      ]
+    ],
+    [
+      "m0:OUT",
+      "or_b_0_0:A",
+      "black",
+      [
+        "h42",
+        "v244.7"
+      ]
+    ],
+    [
+      "m1:OUT",
+      "or_b_0_0:B",
+      "dimgray",
+      [
+        "h58",
+        "v133.9"
+      ]
+    ],
+    [
+      "m2:OUT",
+      "or_b_0_1:A",
+      "maroon",
+      [
+        "h74",
+        "v40.7"
+      ]
+    ],
+    [
+      "m3:OUT",
+      "or_b_0_1:B",
+      "indigo",
+      [
+        "h90",
+        "v-70.1"
+      ]
+    ],
+    [
+      "m4:OUT",
+      "or_b_0_2:A",
+      "darkcyan",
+      [
+        "h106",
+        "v-163.3"
+      ]
+    ],
+    [
+      "m7:OUT",
+      "or_b_0_2:B",
+      "darkolivegreen",
+      [
+        "h154",
+        "v-534.1"
+      ]
+    ],
+    [
+      "m8:OUT",
+      "or_b_0_3:A",
+      "steelblue",
+      [
+        "h170",
+        "v-627.3"
+      ]
+    ],
+    [
+      "m9:OUT",
+      "or_b_0_3:B",
+      "firebrick",
+      [
+        "v8.8",
+        "h186",
+        "v-748.8"
+      ]
+    ],
+    [
+      "or_b_0_0:OUT",
+      "or_b_1_0:A",
+      "orange",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_b_0_1:OUT",
+      "or_b_1_0:B",
+      "orange",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_b_0_2:OUT",
+      "or_b_1_1:A",
+      "orange",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_b_0_3:OUT",
+      "or_b_1_1:B",
+      "orange",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_b_1_0:OUT",
+      "or_b_2_0:A",
+      "orange",
+      [
+        "h60",
+        "v46.4"
+      ]
+    ],
+    [
+      "or_b_1_1:OUT",
+      "or_b_2_0:B",
+      "orange",
+      [
+        "h54",
+        "v-46.4"
+      ]
+    ],
+    [
+      "m0:OUT",
+      "or_c_0_0:A",
+      "black",
+      [
+        "h42",
+        "v508.7"
+      ]
+    ],
+    [
+      "m1:OUT",
+      "or_c_0_0:B",
+      "dimgray",
+      [
+        "h58",
+        "v397.9"
+      ]
+    ],
+    [
+      "m3:OUT",
+      "or_c_0_1:A",
+      "indigo",
+      [
+        "h90",
+        "v174.7"
+      ]
+    ],
+    [
+      "m4:OUT",
+      "or_c_0_1:B",
+      "darkcyan",
+      [
+        "h106",
+        "v63.9"
+      ]
+    ],
+    [
+      "m5:OUT",
+      "or_c_0_2:A",
+      "chocolate",
+      [
+        "h122",
+        "v-29.3"
+      ]
+    ],
+    [
+      "m6:OUT",
+      "or_c_0_2:B",
+      "mediumvioletred",
+      [
+        "h138",
+        "v-140.1"
+      ]
+    ],
+    [
+      "m7:OUT",
+      "or_c_0_3:A",
+      "darkolivegreen",
+      [
+        "h154",
+        "v-233.3"
+      ]
+    ],
+    [
+      "m8:OUT",
+      "or_c_0_3:B",
+      "steelblue",
+      [
+        "h170",
+        "v-344.1"
+      ]
+    ],
+    [
+      "or_c_0_0:OUT",
+      "or_c_1_0:A",
+      "gold",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_c_0_1:OUT",
+      "or_c_1_0:B",
+      "gold",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_c_0_2:OUT",
+      "or_c_1_1:A",
+      "gold",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_c_0_3:OUT",
+      "or_c_1_1:B",
+      "gold",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_c_1_0:OUT",
+      "or_c_2_0:A",
+      "gold",
+      [
+        "h60",
+        "v46.4"
+      ]
+    ],
+    [
+      "or_c_1_1:OUT",
+      "or_c_2_0:B",
+      "gold",
+      [
+        "h54",
+        "v-46.4"
+      ]
+    ],
+    [
+      "or_c_2_0:OUT",
+      "or_c_3_0:A",
+      "gold",
+      [
+        "h60",
+        "v60.4"
+      ]
+    ],
+    [
+      "m9:OUT",
+      "or_c_3_0:B",
+      "firebrick",
+      [
+        "v47.2",
+        "h222.4",
+        "v-474.9",
+        "h391.6",
+        "v-14.7"
+      ]
+    ],
+    [
+      "m0:OUT",
+      "or_d_0_0:A",
+      "black",
+      [
+        "h42",
+        "v828.7"
+      ]
+    ],
+    [
+      "m2:OUT",
+      "or_d_0_0:B",
+      "maroon",
+      [
+        "h74",
+        "v587.9"
+      ]
+    ],
+    [
+      "m3:OUT",
+      "or_d_0_1:A",
+      "indigo",
+      [
+        "h90",
+        "v494.7"
+      ]
+    ],
+    [
+      "m5:OUT",
+      "or_d_0_1:B",
+      "chocolate",
+      [
+        "h122",
+        "v253.9"
+      ]
+    ],
+    [
+      "m6:OUT",
+      "or_d_0_2:A",
+      "mediumvioletred",
+      [
+        "h138",
+        "v160.7"
+      ]
+    ],
+    [
+      "m8:OUT",
+      "or_d_0_2:B",
+      "steelblue",
+      [
+        "h170",
+        "v-80.1"
+      ]
+    ],
+    [
+      "or_d_0_0:OUT",
+      "or_d_1_0:A",
+      "green",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_d_0_1:OUT",
+      "or_d_1_0:B",
+      "green",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_d_0_2:OUT",
+      "or_d_1_1:A",
+      "green",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "m9:OUT",
+      "or_d_1_1:B",
+      "firebrick",
+      [
+        "v-10.4",
+        "h186",
+        "v-153.3",
+        "h188",
+        "v-9.9"
+      ]
+    ],
+    [
+      "or_d_1_0:OUT",
+      "or_d_2_0:A",
+      "green",
+      [
+        "h60",
+        "v46.4"
+      ]
+    ],
+    [
+      "or_d_1_1:OUT",
+      "or_d_2_0:B",
+      "green",
+      [
+        "h54",
+        "v-46.4"
+      ]
+    ],
+    [
+      "m0:OUT",
+      "or_e_0_0:A",
+      "black",
+      [
+        "h42",
+        "v1092.7"
+      ]
+    ],
+    [
+      "m2:OUT",
+      "or_e_0_0:B",
+      "maroon",
+      [
+        "h74",
+        "v851.9"
+      ]
+    ],
+    [
+      "m6:OUT",
+      "or_e_0_1:A",
+      "mediumvioletred",
+      [
+        "h138",
+        "v368.7"
+      ]
+    ],
+    [
+      "m8:OUT",
+      "or_e_0_1:B",
+      "steelblue",
+      [
+        "h170",
+        "v127.9"
+      ]
+    ],
+    [
+      "or_e_0_0:OUT",
+      "or_e_1_0:A",
+      "cyan",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_e_0_1:OUT",
+      "or_e_1_0:B",
+      "cyan",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "m0:OUT",
+      "or_f_0_0:A",
+      "black",
+      [
+        "h42",
+        "v1244.7"
+      ]
+    ],
+    [
+      "m4:OUT",
+      "or_f_0_0:B",
+      "darkcyan",
+      [
+        "h106",
+        "v743.9"
+      ]
+    ],
+    [
+      "m5:OUT",
+      "or_f_0_1:A",
+      "chocolate",
+      [
+        "h122",
+        "v650.7"
+      ]
+    ],
+    [
+      "m6:OUT",
+      "or_f_0_1:B",
+      "mediumvioletred",
+      [
+        "h138",
+        "v539.9"
+      ]
+    ],
+    [
+      "m8:OUT",
+      "or_f_0_2:A",
+      "steelblue",
+      [
+        "h170",
+        "v316.7"
+      ]
+    ],
+    [
+      "m9:OUT",
+      "or_f_0_2:B",
+      "firebrick",
+      [
+        "v-39.2",
+        "h186",
+        "v245.1"
+      ]
+    ],
+    [
+      "or_f_0_0:OUT",
+      "or_f_1_0:A",
+      "blue",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_f_0_1:OUT",
+      "or_f_1_0:B",
+      "blue",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_f_1_0:OUT",
+      "or_f_2_0:A",
+      "blue",
+      [
+        "h60",
+        "v32.4"
+      ]
+    ],
+    [
+      "or_f_0_2:OUT",
+      "or_f_2_0:B",
+      "blue",
+      [
+        "h174",
+        "v-32.4"
+      ]
+    ],
+    [
+      "m2:OUT",
+      "or_g_0_0:A",
+      "maroon",
+      [
+        "h74",
+        "v1192.7"
+      ]
+    ],
+    [
+      "m3:OUT",
+      "or_g_0_0:B",
+      "indigo",
+      [
+        "h90",
+        "v1081.9"
+      ]
+    ],
+    [
+      "m4:OUT",
+      "or_g_0_1:A",
+      "darkcyan",
+      [
+        "h106",
+        "v988.7"
+      ]
+    ],
+    [
+      "m5:OUT",
+      "or_g_0_1:B",
+      "chocolate",
+      [
+        "h122",
+        "v877.9"
+      ]
+    ],
+    [
+      "m6:OUT",
+      "or_g_0_2:A",
+      "mediumvioletred",
+      [
+        "h138",
+        "v784.7"
+      ]
+    ],
+    [
+      "m8:OUT",
+      "or_g_0_2:B",
+      "steelblue",
+      [
+        "h170",
+        "v543.9"
+      ]
+    ],
+    [
+      "or_g_0_0:OUT",
+      "or_g_1_0:A",
+      "purple",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "or_g_0_1:OUT",
+      "or_g_1_0:B",
+      "purple",
+      [
+        "h54",
+        "v-18.4"
+      ]
+    ],
+    [
+      "or_g_0_2:OUT",
+      "or_g_1_1:A",
+      "purple",
+      [
+        "h60",
+        "v18.4"
+      ]
+    ],
+    [
+      "m9:OUT",
+      "or_g_1_1:B",
+      "firebrick",
+      [
+        "v18.4",
+        "h186",
+        "v441.9",
+        "h188",
+        "v9.3"
+      ]
+    ],
+    [
+      "or_g_1_0:OUT",
+      "or_g_2_0:A",
+      "purple",
+      [
+        "h60",
+        "v46.4"
+      ]
+    ],
+    [
+      "or_g_1_1:OUT",
+      "or_g_2_0:B",
+      "purple",
+      [
+        "h54",
+        "v-46.4"
+      ]
+    ],
+    [
+      "or_a_2_0:OUT",
+      "ttout:OUT0",
+      "red",
+      [
+        "h172",
+        "v715.5",
+        "h113.6"
+      ]
+    ],
+    [
+      "or_b_2_0:OUT",
+      "ttout:OUT1",
+      "orange",
+      [
+        "h105.6",
+        "v443.5",
+        "h124.8"
+      ]
+    ],
+    [
+      "or_c_3_0:OUT",
+      "ttout:OUT2",
+      "gold",
+      [
+        "h32",
+        "v254.5",
+        "h133.6"
+      ]
+    ],
+    [
+      "or_d_2_0:OUT",
+      "ttout:OUT3",
+      "green",
+      [
+        "h182",
+        "v-3.5",
+        "h84.4"
+      ]
+    ],
+    [
+      "or_e_1_0:OUT",
+      "ttout:OUT4",
+      "cyan",
+      [
+        "h312",
+        "v-219.5",
+        "h64.8"
+      ]
+    ],
+    [
+      "or_f_2_0:OUT",
+      "ttout:OUT5",
+      "blue",
+      [
+        "h202",
+        "v-526.5",
+        "h64.4"
+      ]
+    ],
+    [
+      "or_g_2_0:OUT",
+      "ttout:OUT6",
+      "purple",
+      [
+        "h212",
+        "v-740.5",
+        "h44.8"
+      ]
+    ],
+    [
+      "seg1:COM.1",
+      "gnd1:GND",
+      "black",
+      [
+        "v860.0",
+        "h-1496"
+      ]
+    ],
+    [
+      "sw1:1b",
+      "ttin:EXTIN0",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:2b",
+      "ttin:EXTIN1",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:3b",
+      "ttin:EXTIN2",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "sw1:4b",
+      "ttin:EXTIN3",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT0",
+      "seg1:A",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT1",
+      "seg1:B",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT2",
+      "seg1:C",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT3",
+      "seg1:D",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT4",
+      "seg1:E",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT5",
+      "seg1:F",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "ttout:EXTOUT6",
+      "seg1:G",
+      "green",
+      [
+        "h0"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}
