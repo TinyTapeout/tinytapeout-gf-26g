@@ -1,0 +1,41 @@
+project:
+  title: "Tiny Neural Language Model"
+  author: "SongCY96"
+  discord: ""
+  description: "An eight-token causal neural language model with learned embeddings and a shared MAC for greedy next-token inference."
+  language: "Verilog"
+  clock_hz: 20000000
+  tiles: "1x1"
+  top_module: "tt_um_songcy96_basic_llm"
+  source_files:
+    - "project.v"
+    - "llm_accelerator.v"
+    - "language_weights.v"
+
+pinout:
+  ui[0]: "TOKEN_0"
+  ui[1]: "TOKEN_1"
+  ui[2]: "TOKEN_2"
+  ui[3]: ""
+  ui[4]: ""
+  ui[5]: ""
+  ui[6]: ""
+  ui[7]: "INPUT_VALID"
+  uo[0]: "RESULT_0"
+  uo[1]: "RESULT_1"
+  uo[2]: "RESULT_2"
+  uo[3]: "RESULT_3"
+  uo[4]: "RESULT_4"
+  uo[5]: "RESULT_5"
+  uo[6]: "RESULT_6"
+  uo[7]: "RESULT_7"
+  uio[0]: "RESULT_8"
+  uio[1]: "CONTEXT_DONE"
+  uio[2]: "TOKEN_DONE"
+  uio[3]: "LOGIT_SELECT"
+  uio[4]: "BUSY"
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+yaml_version: 6
