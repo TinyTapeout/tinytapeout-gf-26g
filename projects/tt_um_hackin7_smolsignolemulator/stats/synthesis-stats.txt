@@ -1,4 +1,4 @@
-170. Printing statistics.
+171. Printing statistics.
 
 === tt_um_hackin7_smolsignolemulator ===
 
@@ -11,7 +11,8 @@
       521        - public wire bits
         8        - ports
        43        - port bits
-     3827 8.23E+04 cells
+     3828 8.23E+04 cells
+        1        -   gds_art
        25   439.04   gf180mcu_fd_sc_mcu7t5v0__and2_1
         4   87.808   gf180mcu_fd_sc_mcu7t5v0__and3_1
         1   24.147   gf180mcu_fd_sc_mcu7t5v0__and4_1
@@ -68,6 +69,8 @@
         1   26.342   gf180mcu_fd_sc_mcu7t5v0__or3_2
         1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
         8   70.246   gf180mcu_fd_sc_mcu7t5v0__tiel
+
+   Area for cell type \gds_art is unknown!
 
    Chip area for module '\tt_um_hackin7_smolsignolemulator': 82269.510400
      of which used for sequential elements: 33599.731200 (40.84%)
