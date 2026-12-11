@@ -1,0 +1,52 @@
+151. Printing statistics.
+
+=== tt_um_pe8sutd_mobilevit_approx ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1836        - wires
+     1871        - wire bits
+      241        - public wires
+      276        - public wire bits
+        8        - ports
+       43        - port bits
+     1852 4.34E+04 cells
+       51  895.642   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       30   658.56   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        5  120.736   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       57 1.25E+03   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      168 2.95E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       15  362.208   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       26  513.677   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        3   39.514   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       99  869.299   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      232 1.48E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       69 2.27E+03   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+        4  280.986   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      280  3073.28   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       69 1.06E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       18  355.622   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      241 3.17E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       56   983.45   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       15   329.28   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       39  856.128   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      135 2.37E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       16  421.478   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+       20   439.04   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       26  627.827   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        9  237.082   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+       29  509.286   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       11  241.472   gf180mcu_fd_sc_mcu7t5v0__or3_1
+       10  263.424   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        6   52.685   gf180mcu_fd_sc_mcu7t5v0__tieh
+        4   35.123   gf180mcu_fd_sc_mcu7t5v0__tiel
+       20  570.752   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        3  158.054   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       68 1.79E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       17  858.323   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_pe8sutd_mobilevit_approx': 43425.446400
+     of which used for sequential elements: 14769.305600 (34.01%)
+
