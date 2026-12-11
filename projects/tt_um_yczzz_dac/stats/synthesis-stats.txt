@@ -19,7 +19,7 @@
       106  1861.53   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
         6  144.883   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
        37  731.002   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
-        3   39.514   gf180mcu_fd_sc_mcu7t5v0__buf_1
+        4   52.685   gf180mcu_fd_sc_mcu7t5v0__buf_1
        79  693.683   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
       156 9.93E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
        16  526.848   gf180mcu_fd_sc_mcu7t5v0__mux2_2
@@ -37,12 +37,12 @@
        28  491.725   gf180mcu_fd_sc_mcu7t5v0__or2_1
         3   65.856   gf180mcu_fd_sc_mcu7t5v0__or3_1
         1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
-        1    8.781   gf180mcu_fd_sc_mcu7t5v0__tieh
-       20  175.616   gf180mcu_fd_sc_mcu7t5v0__tiel
+        2   17.562   gf180mcu_fd_sc_mcu7t5v0__tieh
+       18  158.054   gf180mcu_fd_sc_mcu7t5v0__tiel
        42  1.2E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
        80 2.11E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
        23 1.16E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
 
-   Chip area for module '\tt_um_yczzz_dac': 27132.672000
+   Chip area for module '\tt_um_yczzz_dac': 27137.062400
      of which used for sequential elements: 9931.084800 (36.60%)
 
