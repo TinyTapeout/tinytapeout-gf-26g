@@ -1,50 +1,50 @@
-157. Printing statistics.
+133. Printing statistics.
 
 === tt_um_jack065_sg_flag ===
 
         +----------Local Count, excluding submodules.
         |        +-Local Area, excluding submodules.
         |        | 
-     1069        - wires
-     1104        - wire bits
-      158        - public wires
-      193        - public wire bits
+     1513        - wires
+     1548        - wire bits
+      118        - public wires
+      153        - public wire bits
         8        - ports
        43        - port bits
-     1085 2.65E+04 cells
-       95 1.67E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
-       14  307.328   gf180mcu_fd_sc_mcu7t5v0__and3_1
-        7   169.03   gf180mcu_fd_sc_mcu7t5v0__and4_1
-       14  307.328   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
-       69  1211.75   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
-        4   96.589   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
-       21  414.893   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
-        1   13.171   gf180mcu_fd_sc_mcu7t5v0__buf_1
-       49  430.259   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
-      157 9.99E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+     1529 3.27E+04 cells
+       65 1.14E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        8  193.178   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       27  592.704   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      111 1.95E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       12  289.766   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        2   61.466   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       22   434.65   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+      100   878.08   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      118 7.51E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
         6  197.568   gf180mcu_fd_sc_mcu7t5v0__mux2_2
-      156 1.71E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
-       29  445.626   gf180mcu_fd_sc_mcu7t5v0__nand3_1
-       13  256.838   gf180mcu_fd_sc_mcu7t5v0__nand4_1
-      126 1.66E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
-       29  509.286   gf180mcu_fd_sc_mcu7t5v0__nor3_1
-        9  197.568   gf180mcu_fd_sc_mcu7t5v0__nor4_1
-       16  351.232   gf180mcu_fd_sc_mcu7t5v0__oai211_1
-       71 1.25E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
-        6  158.054   gf180mcu_fd_sc_mcu7t5v0__oai221_1
-        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
-        8  175.616   gf180mcu_fd_sc_mcu7t5v0__oai22_1
-        6  144.883   gf180mcu_fd_sc_mcu7t5v0__oai31_1
-        6  158.054   gf180mcu_fd_sc_mcu7t5v0__oai32_1
-       29  509.286   gf180mcu_fd_sc_mcu7t5v0__or2_1
-        6  131.712   gf180mcu_fd_sc_mcu7t5v0__or3_1
-        3   79.027   gf180mcu_fd_sc_mcu7t5v0__or4_1
-       17  149.274   gf180mcu_fd_sc_mcu7t5v0__tiel
-       25   713.44   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
-        7  368.794   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
-       65 1.71E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
-       20 1.01E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+      273    3E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       49  752.954   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        9  177.811   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      191 2.52E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       32  561.971   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       11  241.472   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       24  526.848   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      115 2.02E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       10  263.424   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+       21  460.992   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       11  265.619   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        9  237.082   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+       44   772.71   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        8  175.616   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
+       42  1.2E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       10  526.848   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+      139 3.66E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       35 1.77E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
 
-   Chip area for module '\tt_um_jack065_sg_flag': 26533.382400
-     of which used for sequential elements: 9994.745600 (37.67%)
+   Chip area for module '\tt_um_jack065_sg_flag': 32726.041600
+     of which used for sequential elements: 7511.974400 (22.95%)
 
