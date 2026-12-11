@@ -1,0 +1,52 @@
+149. Printing statistics.
+
+=== tt_um_graffit1_tinynpu_lite ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     2662        - wires
+     2697        - wire bits
+      589        - public wires
+      624        - public wire bits
+        8        - ports
+       43        - port bits
+     2678 7.78E+04 cells
+       51  895.642   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       28  614.656   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       14  338.061   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       24  526.848   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      155 2.72E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       15  362.208   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       32   983.45   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       46  908.813   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        4   52.685   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      122 1.07E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      588 3.74E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+      327 1.08E+04   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      396 4.35E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       94 1.44E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       17  335.866   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      203 2.67E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       44   772.71   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       11  241.472   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       56 1.23E+03   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      205  3.6E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       12  316.109   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       20   439.04   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       15  362.208   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        4   105.37   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       27  474.163   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        4   35.123   gf180mcu_fd_sc_mcu7t5v0__tieh
+        8   70.246   gf180mcu_fd_sc_mcu7t5v0__tiel
+       45 1.28E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        5  263.424   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       81 2.13E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       14  706.854   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_graffit1_tinynpu_lite': 77775.936000
+     of which used for sequential elements: 37432.550400 (48.13%)
+
