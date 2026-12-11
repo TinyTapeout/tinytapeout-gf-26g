@@ -1,53 +1,52 @@
-150. Printing statistics.
+145. Printing statistics.
 
 === tt_um_gba_yellow ===
 
         +----------Local Count, excluding submodules.
         |        +-Local Area, excluding submodules.
         |        | 
-     1128        - wires
-     1163        - wire bits
-      219        - public wires
-      254        - public wire bits
+     1134        - wires
+     1169        - wire bits
+      180        - public wires
+      215        - public wire bits
         8        - ports
        43        - port bits
-     1144 2.86E+04 cells
-       36  632.218   gf180mcu_fd_sc_mcu7t5v0__and2_1
-       17  373.184   gf180mcu_fd_sc_mcu7t5v0__and3_1
+     1150 2.85E+04 cells
+       38  667.341   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       14  307.328   gf180mcu_fd_sc_mcu7t5v0__and3_1
         8  193.178   gf180mcu_fd_sc_mcu7t5v0__and4_1
-       18  395.136   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
-       53  930.765   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
-       12  289.766   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
-        2   61.466   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
-       13  256.838   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
-        6   79.027   gf180mcu_fd_sc_mcu7t5v0__buf_1
-       74  649.779   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
-      123 7.83E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
-       54 4.03E+03   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
-        4  131.712   gf180mcu_fd_sc_mcu7t5v0__mux2_2
-        1   70.246   gf180mcu_fd_sc_mcu7t5v0__mux4_1
-      185  2030.56   gf180mcu_fd_sc_mcu7t5v0__nand2_1
-       38  583.923   gf180mcu_fd_sc_mcu7t5v0__nand3_1
-       21  414.893   gf180mcu_fd_sc_mcu7t5v0__nand4_1
-      113 1.49E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
-       39  684.902   gf180mcu_fd_sc_mcu7t5v0__nor3_1
-       18  395.136   gf180mcu_fd_sc_mcu7t5v0__nor4_1
-       24  526.848   gf180mcu_fd_sc_mcu7t5v0__oai211_1
-       93 1.63E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
-        5  131.712   gf180mcu_fd_sc_mcu7t5v0__oai221_1
-       21  460.992   gf180mcu_fd_sc_mcu7t5v0__oai22_1
-       17  410.502   gf180mcu_fd_sc_mcu7t5v0__oai31_1
-        9  237.082   gf180mcu_fd_sc_mcu7t5v0__oai32_1
-        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai33_1
-       20  351.232   gf180mcu_fd_sc_mcu7t5v0__or2_1
-        5   109.76   gf180mcu_fd_sc_mcu7t5v0__or3_1
-        2   52.685   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       29  636.608   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       73 1.28E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       11  265.619   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       19  375.379   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       77  676.122   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      107 6.81E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       55 4.11E+03   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+       40  1317.12   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+        2  140.493   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      165  1811.04   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       49  752.954   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       14  276.595   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      117  1541.03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       37  649.779   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       11  241.472   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       22  482.944   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       87 1.53E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       15   329.28   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       18   434.65   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       13  342.451   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       11  193.178   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       11  241.472   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__or4_1
        16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
-       13  370.989   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
-        5  263.424   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
-       63 1.66E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
-       14  706.854   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+       18  513.677   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        3  158.054   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       52 1.37E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       10  504.896   gf180mcu_fd_sc_mcu7t5v0__xor3_1
 
-   Chip area for module '\tt_um_gba_yellow': 28642.969600
-     of which used for sequential elements: 11860.665600 (41.41%)
+   Chip area for module '\tt_um_gba_yellow': 28480.524800
+     of which used for sequential elements: 10916.729600 (38.33%)
 
