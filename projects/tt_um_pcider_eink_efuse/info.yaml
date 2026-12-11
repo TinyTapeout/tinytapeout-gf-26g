@@ -1,0 +1,60 @@
+# Tiny Tapeout project information
+project:
+  title:        "E-ink lock with eFuse secret" # Project title
+  author:       "cider" # Your name
+  discord:      "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "SSD1681 e-ink 7-segment display, kitchen timer and CTF lock with a 32-bit 2x eFuse secret programmed at 3.3 V" # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     10000000 # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 340x160 uM.
+  tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:   "tt_um_pcider_eink_efuse"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+    - "ascii_7seg.v"
+    - "lock.v"
+    - "fuse.v"
+    - "efuse_macro.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "DATA[0] (ASCII[0] / MIN[0])"
+  ui[1]: "DATA[1] (ASCII[1] / MIN[1])"
+  ui[2]: "DATA[2] (ASCII[2] / MIN[2])"
+  ui[3]: "DATA[3] (ASCII[3] / MIN[3])"
+  ui[4]: "DATA[4] (ASCII[4] / MIN[4])"
+  ui[5]: "DATA[5] (ASCII[5] / MIN[5])"
+  ui[6]: "DATA[6] (ASCII[6])"
+  ui[7]: "MODE (1=TEXT, 0=TIMER)"
+
+  # Outputs
+  uo[0]: "BUZZER (~2 kHz alarm)"
+  uo[1]: "TIMER_RUN"
+  uo[2]: "ALARM"
+  uo[3]: "PANEL_BUSY"
+  uo[4]: "LOCK_STATUS (CTF)"
+  uo[5]: "FUSE_DATA / FUSE_VALID"
+  uo[6]: "FUSE_STROBE"
+  uo[7]: "FUSE_BUSY"
+
+  # Bidirectional pins
+  uio[0]: "ECS (panel CS, active low)"
+  uio[1]: "MOSI"
+  uio[2]: "KEY (enter/start, active high)"
+  uio[3]: "SCK"
+  uio[4]: "SRCS (SRAM CS, held high)"
+  uio[5]: "RSTB (panel reset, active low)"
+  uio[6]: "BUSY (panel busy, active high)"
+  uio[7]: "D/C (0=cmd, 1=data)"
+
+# Do not change!
+yaml_version: 6
