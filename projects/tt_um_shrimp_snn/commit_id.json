@@ -1,8 +1,8 @@
 {
   "app": "Tiny Tapeout main a329b99e",
-  "repo": "https://github.com/GuDanXiaXia-xia/Tiny-Tapeout-Shrimp-Number-Recogniser",
-  "commit": "072acd759832b71fe306bd3fa3e416f31e4dc5c6",
-  "workflow_url": "https://github.com/GuDanXiaXia-xia/Tiny-Tapeout-Shrimp-Number-Recogniser/actions/runs/48718627467",
+  "repo": "https://github.com/GuDanXiaXia-xia/Tiny-Tapeout-Shrimp-SNN-Number-Recogniser",
+  "commit": "949fd59062ab2d7ea6696c8608cbead35d201945",
+  "workflow_url": "https://github.com/GuDanXiaXia-xia/Tiny-Tapeout-Shrimp-SNN-Number-Recogniser/actions/runs/48744077465",
   "project_id": 7747,
   "sort_id": 1796921025621
 }
