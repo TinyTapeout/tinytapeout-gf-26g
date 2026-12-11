@@ -1,0 +1,56 @@
+# Tiny Tapeout project information
+project:
+  title:        "Covert DSSS/FHSS LoRa Scrambler" # Project title
+  author:       "clx3210" # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "80-bit Grain-style NLFSR DSSS scrambler, 1-bit sliding correlator, and autonomous SX1262 SPI frequency-hopping controller for covert LoRa" # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     25000000 # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 340x160 uM.
+  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_clx3210_better"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "DATA_IN"
+  ui[1]: "MODE_RX"
+  ui[2]: "HOP_EN"
+  ui[3]: "RATE_0"
+  ui[4]: "RATE_1"
+  ui[5]: "SF_SEL"
+  ui[6]: "AUTO_ACQ"
+  ui[7]: "RUN_EN"
+
+  # Outputs
+  uo[0]: "DIO2_TX"
+  uo[1]: "RX_DATA"
+  uo[2]: "RX_LOCK"
+  uo[3]: "SYM_CLK"
+  uo[4]: "HOP_CH0"
+  uo[5]: "HOP_CH1"
+  uo[6]: "HOP_CH2"
+  uo[7]: "HOP_CH3"
+
+  # Bidirectional pins
+  uio[0]: "KEY_LOAD"
+  uio[1]: "KEY_CLK"
+  uio[2]: "KEY_DATA"
+  uio[3]: "PHASE_SLIP"
+  uio[4]: "SPI_NSS"
+  uio[5]: "SPI_SCK"
+  uio[6]: "SPI_MOSI"
+  uio[7]: "CHIP_CLK"
+
+# Do not change!
+yaml_version: 6
