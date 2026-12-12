@@ -1,0 +1,44 @@
+name: release
+
+# Publishes the artifacts of a successful gds run as a GitHub release
+# (see .github/scripts/create_release.py):
+# - draft: draft-YYYYMMDD, a pre-release for the foundry to precheck
+# - final: tapeout-<TAPEOUT_ID> titled TAPEOUT_TITLE. Set both repo variables first,
+#   e.g. for the wafer.space G803 run:
+#     gh variable set TAPEOUT_ID    -R TinyTapeout/<repo-name> -b ws2612
+#     gh variable set TAPEOUT_TITLE -R TinyTapeout/<repo-name> -b "Wafer Space 2612 (G803) Tapeout"
+
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: 'Release to create'
+        type: choice
+        options: [draft, final]
+        default: draft
+      gds_run:
+        description: 'gds run id or URL (default: the successful gds run of the head of main)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  release:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: .github/scripts
+
+      - name: Create the release
+        run: python .github/scripts/create_release.py "$RELEASE" --gds-run "$GDS_RUN"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE: ${{ inputs.release }}
+          GDS_RUN: ${{ inputs.gds_run }}
+          TAPEOUT_ID: ${{ vars.TAPEOUT_ID }}
+          TAPEOUT_TITLE: ${{ vars.TAPEOUT_TITLE }}

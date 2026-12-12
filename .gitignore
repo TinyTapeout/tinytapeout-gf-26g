@@ -13,3 +13,6 @@ foundry_submission/
 
 # pip-compile
 *.egg-info
+
+# Python
+__pycache__/
